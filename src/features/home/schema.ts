@@ -1,0 +1,13 @@
+import { z } from 'zod';
+export const types = ['hero', 'banner', 'products', 'categories', 'cards', 'story', 'testimonials', 'features'] as const;
+const item = z.object({ id: z.string(), name: z.string(), text: z.string(), badge: z.string(), link: z.string(), image: z.string(),
+  images: z.array(z.string()).default([]), colors: z.string().default(''), sizes: z.string().default(''), stock: z.string().default(''), details: z.string().default(''), shipping: z.string().default('') });
+const section = z.object({ id: z.string(), type: z.enum(types), title: z.string().min(1), text: z.string(),
+  button: z.string(), link: z.string(), image: z.string(), items: z.array(item) });
+const menu = z.array(z.object({ label: z.string(), link: z.string(),
+  columns: z.array(z.object({ heading: z.string(), links: z.array(z.object({ label: z.string(), link: z.string() })) })) }));
+export const siteSchema = z.object({ logo: z.string().default(''), sections: z.array(section), collections: z.array(section).default([]), header: menu, footer: menu });
+export type Site = z.infer<typeof siteSchema>;
+export type Section = Site['sections'][number];
+export type Item = Section['items'][number];
+export type Menu = Site['header'];

@@ -1,0 +1,4 @@
+{ "name": "flora-fashion", "private": true,
+  "scripts": { "dev": "next dev", "build": "next build", "start": "next start", "typecheck": "tsc --noEmit" },
+  "dependencies": { "next": "16.5.2", "react": "^19", "react-dom": "^19", "server-only": "^0.0.1", "sharp": "^0.34", "zod": "^4" },
+  "devDependencies": { "typescript": "^5", "@types/node": "^22", "@types/react": "^19", "@types/react-dom": "^19" } }
