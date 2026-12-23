@@ -1,4 +1,5 @@
 {
+  "logo": "/uploads/fa2979a4-de79-4576-9b3e-184e018b9493.webp",
   "sections": [
     {
       "id": "hero",
@@ -30,7 +31,8 @@
           "colors": "",
           "sizes": "",
           "stock": "",
-          "details": ""
+          "details": "",
+          "shipping": ""
         },
         {
           "id": "new-1",
@@ -43,7 +45,8 @@
           "colors": "Red,Green",
           "sizes": "S,M,L",
           "stock": "5",
-          "details": ""
+          "details": "",
+          "shipping": ""
         },
         {
           "id": "new-2",
@@ -56,7 +59,8 @@
           "colors": "",
           "sizes": "",
           "stock": "",
-          "details": ""
+          "details": "",
+          "shipping": ""
         },
         {
           "id": "new-3",
@@ -69,7 +73,8 @@
           "colors": "",
           "sizes": "",
           "stock": "",
-          "details": ""
+          "details": "",
+          "shipping": ""
         }
       ]
     },
@@ -93,7 +98,8 @@
           "colors": "",
           "sizes": "",
           "stock": "",
-          "details": ""
+          "details": "",
+          "shipping": ""
         },
         {
           "id": "cat-1",
@@ -106,7 +112,8 @@
           "colors": "",
           "sizes": "",
           "stock": "",
-          "details": ""
+          "details": "",
+          "shipping": ""
         },
         {
           "id": "cat-2",
@@ -119,7 +126,8 @@
           "colors": "",
           "sizes": "",
           "stock": "",
-          "details": ""
+          "details": "",
+          "shipping": ""
         },
         {
           "id": "cat-3",
@@ -132,7 +140,8 @@
           "colors": "",
           "sizes": "",
           "stock": "",
-          "details": ""
+          "details": "",
+          "shipping": ""
         }
       ]
     },
@@ -156,7 +165,8 @@
           "colors": "",
           "sizes": "",
           "stock": "",
-          "details": ""
+          "details": "",
+          "shipping": ""
         },
         {
           "id": "best-1",
@@ -169,7 +179,8 @@
           "colors": "",
           "sizes": "",
           "stock": "",
-          "details": ""
+          "details": "",
+          "shipping": ""
         },
         {
           "id": "best-2",
@@ -182,7 +193,8 @@
           "colors": "",
           "sizes": "",
           "stock": "",
-          "details": ""
+          "details": "",
+          "shipping": ""
         },
         {
           "id": "best-3",
@@ -195,7 +207,8 @@
           "colors": "",
           "sizes": "",
           "stock": "",
-          "details": ""
+          "details": "",
+          "shipping": ""
         }
       ]
     },
@@ -229,7 +242,8 @@
           "colors": "Red,Green",
           "sizes": "S,M,l",
           "stock": "10",
-          "details": ""
+          "details": "",
+          "shipping": ""
         },
         {
           "id": "unstitched-1",
@@ -242,7 +256,8 @@
           "colors": "",
           "sizes": "",
           "stock": "",
-          "details": ""
+          "details": "",
+          "shipping": ""
         },
         {
           "id": "unstitched-2",
@@ -255,7 +270,8 @@
           "colors": "",
           "sizes": "",
           "stock": "",
-          "details": ""
+          "details": "",
+          "shipping": ""
         },
         {
           "id": "unstitched-3",
@@ -268,7 +284,8 @@
           "colors": "",
           "sizes": "",
           "stock": "",
-          "details": ""
+          "details": "",
+          "shipping": ""
         }
       ]
     },
@@ -292,7 +309,8 @@
           "colors": "",
           "sizes": "",
           "stock": "",
-          "details": ""
+          "details": "",
+          "shipping": ""
         },
         {
           "id": "fabric-1",
@@ -305,7 +323,8 @@
           "colors": "",
           "sizes": "",
           "stock": "",
-          "details": ""
+          "details": "",
+          "shipping": ""
         },
         {
           "id": "fabric-2",
@@ -318,7 +337,8 @@
           "colors": "",
           "sizes": "",
           "stock": "",
-          "details": ""
+          "details": "",
+          "shipping": ""
         },
         {
           "id": "fabric-3",
@@ -331,7 +351,8 @@
           "colors": "",
           "sizes": "",
           "stock": "",
-          "details": ""
+          "details": "",
+          "shipping": ""
         },
         {
           "id": "fabric-4",
@@ -344,7 +365,8 @@
           "colors": "",
           "sizes": "",
           "stock": "",
-          "details": ""
+          "details": "",
+          "shipping": ""
         }
       ]
     },
@@ -378,7 +400,8 @@
           "colors": "",
           "sizes": "",
           "stock": "",
-          "details": ""
+          "details": "",
+          "shipping": ""
         },
         {
           "id": "sarees-1",
@@ -391,7 +414,8 @@
           "colors": "",
           "sizes": "",
           "stock": "",
-          "details": ""
+          "details": "",
+          "shipping": ""
         },
         {
           "id": "sarees-2",
@@ -404,7 +428,8 @@
           "colors": "",
           "sizes": "",
           "stock": "",
-          "details": ""
+          "details": "",
+          "shipping": ""
         }
       ]
     },
@@ -438,7 +463,8 @@
           "colors": "",
           "sizes": "",
           "stock": "",
-          "details": ""
+          "details": "",
+          "shipping": ""
         },
         {
           "id": "reviews-1",
@@ -451,7 +477,8 @@
           "colors": "",
           "sizes": "",
           "stock": "",
-          "details": ""
+          "details": "",
+          "shipping": ""
         }
       ]
     },
@@ -475,7 +502,8 @@
           "colors": "",
           "sizes": "",
           "stock": "",
-          "details": ""
+          "details": "",
+          "shipping": ""
         },
         {
           "id": "features-1",
@@ -488,7 +516,8 @@
           "colors": "",
           "sizes": "",
           "stock": "",
-          "details": ""
+          "details": "",
+          "shipping": ""
         },
         {
           "id": "features-2",
@@ -501,11 +530,13 @@
           "colors": "",
           "sizes": "",
           "stock": "",
-          "details": ""
+          "details": "",
+          "shipping": ""
         }
       ]
     }
   ],
+  "collections": [],
   "header": [
     {
       "label": "Home",
