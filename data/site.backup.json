@@ -8,8 +8,12 @@
       "text": "From everyday elegance to special occasion styles, find your Flora favourite.",
       "button": "Shop now",
       "link": "/",
-      "image": "/uploads/pixabay-3064633.webp",
-      "items": []
+      "image": "/uploads/pixabay-1505407.webp",
+      "items": [],
+      "source": "",
+      "picks": [],
+      "hidden": false,
+      "limit": 0
     },
     {
       "id": "new",
@@ -19,64 +23,16 @@
       "button": "View all",
       "link": "/",
       "image": "",
-      "items": [
-        {
-          "id": "new-0",
-          "name": "Crape co-ords",
-          "text": "",
-          "badge": "",
-          "link": "/",
-          "image": "/uploads/pixabay-4983587.webp",
-          "images": [],
-          "colors": "",
-          "sizes": "",
-          "stock": "",
-          "details": "",
-          "shipping": ""
-        },
-        {
-          "id": "new-1",
-          "name": "Hand worked aline top and dupatta",
-          "text": "Rs. 1,095.00",
-          "badge": "",
-          "link": "/",
-          "image": "/uploads/pixabay-2605536.webp",
-          "images": [],
-          "colors": "Red,Green",
-          "sizes": "S,M,L",
-          "stock": "5",
-          "details": "",
-          "shipping": ""
-        },
-        {
-          "id": "new-2",
-          "name": "Hand worked slitted top and dupatta",
-          "text": "",
-          "badge": "",
-          "link": "/",
-          "image": "/uploads/pixabay-2605605.webp",
-          "images": [],
-          "colors": "",
-          "sizes": "",
-          "stock": "",
-          "details": "",
-          "shipping": ""
-        },
-        {
-          "id": "new-3",
-          "name": "Crepe kaftan tops",
-          "text": "Rs. 1,500.00",
-          "badge": "",
-          "link": "/",
-          "image": "/uploads/pixabay-1746571.webp",
-          "images": [],
-          "colors": "",
-          "sizes": "",
-          "stock": "",
-          "details": "",
-          "shipping": ""
-        }
-      ]
+      "items": [],
+      "source": "picked",
+      "picks": [
+        "new-0",
+        "new-1",
+        "new-2",
+        "new-3"
+      ],
+      "hidden": false,
+      "limit": 0
     },
     {
       "id": "cat",
@@ -93,13 +49,15 @@
           "text": "",
           "badge": "",
           "link": "/",
-          "image": "/uploads/pixabay-10499067.webp",
+          "image": "/uploads/pixabay-8298204.webp",
           "images": [],
           "colors": "",
           "sizes": "",
           "stock": "",
           "details": "",
-          "shipping": ""
+          "shipping": "",
+          "specs": "",
+          "createdAt": 0
         },
         {
           "id": "cat-1",
@@ -107,13 +65,15 @@
           "text": "",
           "badge": "",
           "link": "/",
-          "image": "/uploads/pixabay-10499067.webp",
+          "image": "/uploads/pixabay-1505415.webp",
           "images": [],
           "colors": "",
           "sizes": "",
           "stock": "",
           "details": "",
-          "shipping": ""
+          "shipping": "",
+          "specs": "",
+          "createdAt": 0
         },
         {
           "id": "cat-2",
@@ -121,13 +81,15 @@
           "text": "",
           "badge": "",
           "link": "/",
-          "image": "/uploads/pixabay-1746573.webp",
+          "image": "/uploads/pixabay-8011886.webp",
           "images": [],
           "colors": "",
           "sizes": "",
           "stock": "",
           "details": "",
-          "shipping": ""
+          "shipping": "",
+          "specs": "",
+          "createdAt": 0
         },
         {
           "id": "cat-3",
@@ -135,15 +97,21 @@
           "text": "",
           "badge": "",
           "link": "/",
-          "image": "/uploads/pixabay-4986622.webp",
+          "image": "/uploads/pixabay-4762352.webp",
           "images": [],
           "colors": "",
           "sizes": "",
           "stock": "",
           "details": "",
-          "shipping": ""
+          "shipping": "",
+          "specs": "",
+          "createdAt": 0
         }
-      ]
+      ],
+      "source": "",
+      "picks": [],
+      "hidden": false,
+      "limit": 0
     },
     {
       "id": "best",
@@ -153,64 +121,16 @@
       "button": "View all",
       "link": "/",
       "image": "",
-      "items": [
-        {
-          "id": "best-0",
-          "name": "Hand worked long tops",
-          "text": "",
-          "badge": "",
-          "link": "/",
-          "image": "/uploads/pixabay-5409760.webp",
-          "images": [],
-          "colors": "",
-          "sizes": "",
-          "stock": "",
-          "details": "",
-          "shipping": ""
-        },
-        {
-          "id": "best-1",
-          "name": "Semi raw silk top and dupatta",
-          "text": "",
-          "badge": "",
-          "link": "/",
-          "image": "/uploads/pixabay-2605200.webp",
-          "images": [],
-          "colors": "",
-          "sizes": "",
-          "stock": "",
-          "details": "",
-          "shipping": ""
-        },
-        {
-          "id": "best-2",
-          "name": "Unstitched salwar suits",
-          "text": "",
-          "badge": "",
-          "link": "/",
-          "image": "/uploads/pixabay-5038768.webp",
-          "images": [],
-          "colors": "",
-          "sizes": "",
-          "stock": "",
-          "details": "",
-          "shipping": ""
-        },
-        {
-          "id": "best-3",
-          "name": "Anarkali tops",
-          "text": "",
-          "badge": "",
-          "link": "/",
-          "image": "/uploads/pixabay-5409763.webp",
-          "images": [],
-          "colors": "",
-          "sizes": "",
-          "stock": "",
-          "details": "",
-          "shipping": ""
-        }
-      ]
+      "items": [],
+      "source": "picked",
+      "picks": [
+        "best-0",
+        "best-1",
+        "best-2",
+        "best-3"
+      ],
+      "hidden": false,
+      "limit": 0
     },
     {
       "id": "sale",
@@ -219,8 +139,12 @@
       "text": "Up to 50% off on sarees, lehengas & ethnic styles",
       "button": "Shop the sale",
       "link": "/",
-      "image": "/uploads/pixabay-5993762.webp",
-      "items": []
+      "image": "/uploads/pixabay-5450103.webp",
+      "items": [],
+      "source": "",
+      "picks": [],
+      "hidden": false,
+      "limit": 0
     },
     {
       "id": "unstitched",
@@ -230,64 +154,16 @@
       "button": "View all",
       "link": "/",
       "image": "",
-      "items": [
-        {
-          "id": "unstitched-0",
-          "name": "Silk saree",
-          "text": "",
-          "badge": "Sold Out",
-          "link": "/",
-          "image": "/uploads/pixabay-6617238.webp",
-          "images": [],
-          "colors": "Red,Green",
-          "sizes": "S,M,l",
-          "stock": "10",
-          "details": "",
-          "shipping": ""
-        },
-        {
-          "id": "unstitched-1",
-          "name": "Embroidered suit material",
-          "text": "",
-          "badge": "Sold Out",
-          "link": "/",
-          "image": "/uploads/pixabay-6555928.webp",
-          "images": [],
-          "colors": "",
-          "sizes": "",
-          "stock": "",
-          "details": "",
-          "shipping": ""
-        },
-        {
-          "id": "unstitched-2",
-          "name": "Brown suit material",
-          "text": "",
-          "badge": "Sold Out",
-          "link": "/",
-          "image": "/uploads/pixabay-10499067.webp",
-          "images": [],
-          "colors": "",
-          "sizes": "",
-          "stock": "",
-          "details": "",
-          "shipping": ""
-        },
-        {
-          "id": "unstitched-3",
-          "name": "Red suit material",
-          "text": "",
-          "badge": "",
-          "link": "/",
-          "image": "/uploads/pixabay-8334283.webp",
-          "images": [],
-          "colors": "",
-          "sizes": "",
-          "stock": "",
-          "details": "",
-          "shipping": ""
-        }
-      ]
+      "items": [],
+      "source": "picked",
+      "picks": [
+        "unstitched-0",
+        "unstitched-1",
+        "unstitched-2",
+        "unstitched-3"
+      ],
+      "hidden": false,
+      "limit": 0
     },
     {
       "id": "fabric",
@@ -304,13 +180,15 @@
           "text": "",
           "badge": "",
           "link": "/",
-          "image": "/uploads/pixabay-10075296.webp",
+          "image": "/uploads/pixabay-8325810.webp",
           "images": [],
           "colors": "",
           "sizes": "",
           "stock": "",
           "details": "",
-          "shipping": ""
+          "shipping": "",
+          "specs": "",
+          "createdAt": 0
         },
         {
           "id": "fabric-1",
@@ -318,13 +196,15 @@
           "text": "",
           "badge": "",
           "link": "/",
-          "image": "/uploads/pixabay-8334283.webp",
+          "image": "/uploads/pixabay-2306851.webp",
           "images": [],
           "colors": "",
           "sizes": "",
           "stock": "",
           "details": "",
-          "shipping": ""
+          "shipping": "",
+          "specs": "",
+          "createdAt": 0
         },
         {
           "id": "fabric-2",
@@ -332,13 +212,15 @@
           "text": "",
           "badge": "",
           "link": "/",
-          "image": "/uploads/pixabay-10427763.webp",
+          "image": "/uploads/pixabay-1050929.webp",
           "images": [],
           "colors": "",
           "sizes": "",
           "stock": "",
           "details": "",
-          "shipping": ""
+          "shipping": "",
+          "specs": "",
+          "createdAt": 0
         },
         {
           "id": "fabric-3",
@@ -346,13 +228,15 @@
           "text": "",
           "badge": "",
           "link": "/",
-          "image": "/uploads/pixabay-6617238.webp",
+          "image": "/uploads/pixabay-4419738.webp",
           "images": [],
           "colors": "",
           "sizes": "",
           "stock": "",
           "details": "",
-          "shipping": ""
+          "shipping": "",
+          "specs": "",
+          "createdAt": 0
         },
         {
           "id": "fabric-4",
@@ -360,15 +244,21 @@
           "text": "",
           "badge": "",
           "link": "/",
-          "image": "/uploads/pixabay-10136060.webp",
+          "image": "/uploads/pixabay-1050930.webp",
           "images": [],
           "colors": "",
           "sizes": "",
           "stock": "",
           "details": "",
-          "shipping": ""
+          "shipping": "",
+          "specs": "",
+          "createdAt": 0
         }
-      ]
+      ],
+      "source": "",
+      "picks": [],
+      "hidden": false,
+      "limit": 0
     },
     {
       "id": "story",
@@ -377,8 +267,12 @@
       "text": "Add your brand story here: when you started, where your stores are and what you sell.",
       "button": "Read more",
       "link": "/",
-      "image": "/uploads/pixabay-2288068.webp",
-      "items": []
+      "image": "/uploads/pixabay-5443920.webp",
+      "items": [],
+      "source": "",
+      "picks": [],
+      "hidden": false,
+      "limit": 0
     },
     {
       "id": "sarees",
@@ -395,13 +289,15 @@
           "text": "Rich weaves crafted for grand celebrations.",
           "badge": "",
           "link": "/",
-          "image": "/uploads/pixabay-3795489.webp",
+          "image": "/uploads/pixabay-7603569.webp",
           "images": [],
           "colors": "",
           "sizes": "",
           "stock": "",
           "details": "",
-          "shipping": ""
+          "shipping": "",
+          "specs": "",
+          "createdAt": 0
         },
         {
           "id": "sarees-1",
@@ -409,13 +305,15 @@
           "text": "A perfect blend of tradition and comfort.",
           "badge": "",
           "link": "/",
-          "image": "/uploads/pixabay-2722656.webp",
+          "image": "/uploads/pixabay-1050936.webp",
           "images": [],
           "colors": "",
           "sizes": "",
           "stock": "",
           "details": "",
-          "shipping": ""
+          "shipping": "",
+          "specs": "",
+          "createdAt": 0
         },
         {
           "id": "sarees-2",
@@ -423,15 +321,21 @@
           "text": "Heritage weaves for a royal you.",
           "badge": "",
           "link": "/",
-          "image": "/uploads/pixabay-5719921.webp",
+          "image": "/uploads/pixabay-10280888.webp",
           "images": [],
           "colors": "",
           "sizes": "",
           "stock": "",
           "details": "",
-          "shipping": ""
+          "shipping": "",
+          "specs": "",
+          "createdAt": 0
         }
-      ]
+      ],
+      "source": "",
+      "picks": [],
+      "hidden": false,
+      "limit": 0
     },
     {
       "id": "grand",
@@ -440,8 +344,12 @@
       "text": "Exclusive offers on premium ethnic styles",
       "button": "Shop the sale",
       "link": "/",
-      "image": "/uploads/pixabay-1692849.webp",
-      "items": []
+      "image": "/uploads/pixabay-4004298.webp",
+      "items": [],
+      "source": "",
+      "picks": [],
+      "hidden": false,
+      "limit": 0
     },
     {
       "id": "reviews",
@@ -464,7 +372,9 @@
           "sizes": "",
           "stock": "",
           "details": "",
-          "shipping": ""
+          "shipping": "",
+          "specs": "",
+          "createdAt": 0
         },
         {
           "id": "reviews-1",
@@ -478,9 +388,15 @@
           "sizes": "",
           "stock": "",
           "details": "",
-          "shipping": ""
+          "shipping": "",
+          "specs": "",
+          "createdAt": 0
         }
-      ]
+      ],
+      "source": "",
+      "picks": [],
+      "hidden": false,
+      "limit": 0
     },
     {
       "id": "features",
@@ -503,7 +419,9 @@
           "sizes": "",
           "stock": "",
           "details": "",
-          "shipping": ""
+          "shipping": "",
+          "specs": "",
+          "createdAt": 0
         },
         {
           "id": "features-1",
@@ -517,7 +435,9 @@
           "sizes": "",
           "stock": "",
           "details": "",
-          "shipping": ""
+          "shipping": "",
+          "specs": "",
+          "createdAt": 0
         },
         {
           "id": "features-2",
@@ -531,12 +451,382 @@
           "sizes": "",
           "stock": "",
           "details": "",
-          "shipping": ""
+          "shipping": "",
+          "specs": "",
+          "createdAt": 0
         }
-      ]
+      ],
+      "source": "",
+      "picks": [],
+      "hidden": false,
+      "limit": 0
     }
   ],
-  "collections": [],
+  "collections": [
+    {
+      "id": "kurtis",
+      "type": "products",
+      "title": "Kurtis",
+      "text": "",
+      "button": "",
+      "link": "/",
+      "image": "",
+      "items": [
+        {
+          "id": "new-0",
+          "name": "Crape co-ords",
+          "text": "",
+          "badge": "",
+          "link": "/",
+          "image": "/uploads/pixabay-6916475.webp",
+          "images": [],
+          "colors": "",
+          "sizes": "",
+          "stock": "",
+          "details": "",
+          "shipping": "",
+          "specs": "",
+          "createdAt": 0
+        },
+        {
+          "id": "new-1",
+          "name": "Hand worked aline top and dupatta",
+          "text": "Rs. 1,095.00",
+          "badge": "",
+          "link": "/",
+          "image": "/uploads/pixabay-7405415.webp",
+          "images": [],
+          "colors": "Red,Green",
+          "sizes": "S,M,L",
+          "stock": "5",
+          "details": "",
+          "shipping": "",
+          "specs": "",
+          "createdAt": 0
+        },
+        {
+          "id": "new-2",
+          "name": "Hand worked slitted top and dupatta",
+          "text": "",
+          "badge": "",
+          "link": "/",
+          "image": "/uploads/pixabay-787690.webp",
+          "images": [],
+          "colors": "",
+          "sizes": "",
+          "stock": "",
+          "details": "",
+          "shipping": "",
+          "specs": "",
+          "createdAt": 0
+        },
+        {
+          "id": "new-3",
+          "name": "Crepe kaftan tops",
+          "text": "Rs. 1,500.00",
+          "badge": "",
+          "link": "/",
+          "image": "/uploads/pixabay-1505415.webp",
+          "images": [],
+          "colors": "",
+          "sizes": "",
+          "stock": "",
+          "details": "",
+          "shipping": "",
+          "specs": "",
+          "createdAt": 0
+        },
+        {
+          "id": "best-0",
+          "name": "Hand worked long tops",
+          "text": "",
+          "badge": "",
+          "link": "/",
+          "image": "/uploads/pixabay-7600007.webp",
+          "images": [],
+          "colors": "",
+          "sizes": "",
+          "stock": "",
+          "details": "",
+          "shipping": "",
+          "specs": "",
+          "createdAt": 0
+        },
+        {
+          "id": "best-1",
+          "name": "Semi raw silk top and dupatta",
+          "text": "",
+          "badge": "",
+          "link": "/",
+          "image": "/uploads/pixabay-7729639.webp",
+          "images": [],
+          "colors": "",
+          "sizes": "",
+          "stock": "",
+          "details": "",
+          "shipping": "",
+          "specs": "",
+          "createdAt": 0
+        },
+        {
+          "id": "best-3",
+          "name": "Anarkali tops",
+          "text": "",
+          "badge": "",
+          "link": "/",
+          "image": "/uploads/pixabay-2650276.webp",
+          "images": [],
+          "colors": "",
+          "sizes": "",
+          "stock": "",
+          "details": "",
+          "shipping": "",
+          "specs": "",
+          "createdAt": 0
+        }
+      ],
+      "source": "",
+      "picks": [],
+      "hidden": false,
+      "limit": 0
+    },
+    {
+      "id": "saree",
+      "type": "products",
+      "title": "Saree",
+      "text": "",
+      "button": "",
+      "link": "/",
+      "image": "/uploads/pixabay-8298204.webp",
+      "items": [
+        {
+          "id": "unstitched-0",
+          "name": "Silk saree",
+          "text": "",
+          "badge": "Sold Out",
+          "link": "/",
+          "image": "/uploads/pixabay-9589653.webp",
+          "images": [],
+          "colors": "Red,Green",
+          "sizes": "S,M,l",
+          "stock": "10",
+          "details": "",
+          "shipping": "",
+          "specs": "",
+          "createdAt": 0
+        }
+      ],
+      "source": "",
+      "picks": [],
+      "hidden": false,
+      "limit": 0
+    },
+    {
+      "id": "lehengas",
+      "type": "products",
+      "title": "Lehengas",
+      "text": "",
+      "button": "",
+      "link": "/",
+      "image": "/uploads/pixabay-1505415.webp",
+      "items": [],
+      "source": "",
+      "picks": [],
+      "hidden": false,
+      "limit": 0
+    },
+    {
+      "id": "salwar-suits",
+      "type": "products",
+      "title": "Salwar suits",
+      "text": "",
+      "button": "",
+      "link": "/",
+      "image": "/uploads/pixabay-8011886.webp",
+      "items": [
+        {
+          "id": "best-2",
+          "name": "Unstitched salwar suits",
+          "text": "",
+          "badge": "",
+          "link": "/",
+          "image": "/uploads/pixabay-9417377.webp",
+          "images": [],
+          "colors": "",
+          "sizes": "",
+          "stock": "",
+          "details": "",
+          "shipping": "",
+          "specs": "",
+          "createdAt": 0
+        },
+        {
+          "id": "unstitched-1",
+          "name": "Embroidered suit material",
+          "text": "",
+          "badge": "Sold Out",
+          "link": "/",
+          "image": "/uploads/pixabay-2354803.webp",
+          "images": [],
+          "colors": "",
+          "sizes": "",
+          "stock": "",
+          "details": "",
+          "shipping": "",
+          "specs": "",
+          "createdAt": 0
+        },
+        {
+          "id": "unstitched-2",
+          "name": "Brown suit material",
+          "text": "",
+          "badge": "Sold Out",
+          "link": "/",
+          "image": "/uploads/pixabay-7074334.webp",
+          "images": [],
+          "colors": "",
+          "sizes": "",
+          "stock": "",
+          "details": "",
+          "shipping": "",
+          "specs": "",
+          "createdAt": 0
+        },
+        {
+          "id": "unstitched-3",
+          "name": "Red suit material",
+          "text": "",
+          "badge": "",
+          "link": "/",
+          "image": "/uploads/pixabay-5576796.webp",
+          "images": [],
+          "colors": "",
+          "sizes": "",
+          "stock": "",
+          "details": "",
+          "shipping": "",
+          "specs": "",
+          "createdAt": 0
+        }
+      ],
+      "source": "",
+      "picks": [],
+      "hidden": false,
+      "limit": 0
+    },
+    {
+      "id": "chikankari-elegance",
+      "type": "products",
+      "title": "Chikankari elegance",
+      "text": "",
+      "button": "",
+      "link": "/",
+      "image": "/uploads/pixabay-8325810.webp",
+      "items": [],
+      "source": "",
+      "picks": [],
+      "hidden": false,
+      "limit": 0
+    },
+    {
+      "id": "banarasi-heritage",
+      "type": "products",
+      "title": "Banarasi heritage",
+      "text": "",
+      "button": "",
+      "link": "/",
+      "image": "/uploads/pixabay-2306851.webp",
+      "items": [],
+      "source": "",
+      "picks": [],
+      "hidden": false,
+      "limit": 0
+    },
+    {
+      "id": "chanderi-charm",
+      "type": "products",
+      "title": "Chanderi charm",
+      "text": "",
+      "button": "",
+      "link": "/",
+      "image": "/uploads/pixabay-1050929.webp",
+      "items": [],
+      "source": "",
+      "picks": [],
+      "hidden": false,
+      "limit": 0
+    },
+    {
+      "id": "cotton-classics",
+      "type": "products",
+      "title": "Cotton classics",
+      "text": "",
+      "button": "",
+      "link": "/",
+      "image": "/uploads/pixabay-4419738.webp",
+      "items": [],
+      "source": "",
+      "picks": [],
+      "hidden": false,
+      "limit": 0
+    },
+    {
+      "id": "silk-stories",
+      "type": "products",
+      "title": "Silk stories",
+      "text": "",
+      "button": "",
+      "link": "/",
+      "image": "/uploads/pixabay-1050930.webp",
+      "items": [],
+      "source": "",
+      "picks": [],
+      "hidden": false,
+      "limit": 0
+    },
+    {
+      "id": "banarasi-sarees",
+      "type": "products",
+      "title": "Banarasi sarees",
+      "text": "",
+      "button": "",
+      "link": "/",
+      "image": "/uploads/pixabay-7603569.webp",
+      "items": [],
+      "source": "",
+      "picks": [],
+      "hidden": false,
+      "limit": 0
+    },
+    {
+      "id": "semi-silk-saree",
+      "type": "products",
+      "title": "Semi silk saree",
+      "text": "",
+      "button": "",
+      "link": "/",
+      "image": "/uploads/pixabay-1050936.webp",
+      "items": [],
+      "source": "",
+      "picks": [],
+      "hidden": false,
+      "limit": 0
+    },
+    {
+      "id": "kanjivaram-saree",
+      "type": "products",
+      "title": "Kanjivaram saree",
+      "text": "",
+      "button": "",
+      "link": "/",
+      "image": "/uploads/pixabay-10280888.webp",
+      "items": [],
+      "source": "",
+      "picks": [],
+      "hidden": false,
+      "limit": 0
+    }
+  ],
   "header": [
     {
       "label": "Home",

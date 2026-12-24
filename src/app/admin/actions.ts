@@ -1,4 +1,5 @@
 'use server';
+import { appendFile } from 'node:fs/promises';
 import { revalidatePath } from 'next/cache';
 import { redirect } from 'next/navigation';
 import { cookies } from 'next/headers';
@@ -186,4 +187,20 @@ async function applyItem(site: Site, item: Item, f: FormData) {
   if (galleryUrl) item.images.push(httpsLink(galleryUrl));
   for (const k of ['colors', 'sizes', 'stock', 'details', 'shipping', 'specs'] as const) if (f.has(k)) item[k] = get(f, k);
   await commit(site, [old, ...removed]);
+}
+export async function removePhoto(f: FormData) {
+  const site = await load();
+  const item = find(site, f)?.items.find(x => x.id === get(f, 'item'));
+  const photo = get(f, 'photo');
+  if (!item) return;
+  item.images = item.images.filter(x => x !== photo);
+  // Remember rejected demo photos so the script does not download them again.
+  const id = photo.match(/pixabay-(\d+)/)?.[1];
+  if (id) await appendFile('data/rejected-photos.txt', `${id}\n`);
+  await commit(site, [photo]);
+}
+export async function reorder(ids: string[]) {
+  const site = await load();
+  site.sections.sort((a, b) => ids.indexOf(a.id) - ids.indexOf(b.id));
+  await commit(site);
 }

@@ -56,6 +56,7 @@
           "stock": "",
           "details": "",
           "shipping": "",
+          "specs": "",
           "createdAt": 0
         },
         {
@@ -71,6 +72,7 @@
           "stock": "",
           "details": "",
           "shipping": "",
+          "specs": "",
           "createdAt": 0
         },
         {
@@ -79,13 +81,14 @@
           "text": "",
           "badge": "",
           "link": "/",
-          "image": "/uploads/pixabay-8011886.webp",
+          "image": "/uploads/pixabay-6916475.webp",
           "images": [],
           "colors": "",
           "sizes": "",
           "stock": "",
           "details": "",
           "shipping": "",
+          "specs": "",
           "createdAt": 0
         },
         {
@@ -94,13 +97,14 @@
           "text": "",
           "badge": "",
           "link": "/",
-          "image": "/uploads/pixabay-4762352.webp",
+          "image": "/uploads/pixabay-1505415.webp",
           "images": [],
           "colors": "",
           "sizes": "",
           "stock": "",
           "details": "",
           "shipping": "",
+          "specs": "",
           "createdAt": 0
         }
       ],
@@ -176,18 +180,35 @@
           "text": "",
           "badge": "",
           "link": "/",
-          "image": "/uploads/pixabay-8325810.webp",
+          "image": "/uploads/pixabay-8011886.webp",
           "images": [],
           "colors": "",
           "sizes": "",
           "stock": "",
           "details": "",
           "shipping": "",
+          "specs": "",
           "createdAt": 0
         },
         {
           "id": "fabric-1",
           "name": "Banarasi heritage",
+          "text": "",
+          "badge": "",
+          "link": "/",
+          "image": "/uploads/pixabay-9589653.webp",
+          "images": [],
+          "colors": "",
+          "sizes": "",
+          "stock": "",
+          "details": "",
+          "shipping": "",
+          "specs": "",
+          "createdAt": 0
+        },
+        {
+          "id": "fabric-2",
+          "name": "Chanderi charm",
           "text": "",
           "badge": "",
           "link": "/",
@@ -198,11 +219,28 @@
           "stock": "",
           "details": "",
           "shipping": "",
+          "specs": "",
           "createdAt": 0
         },
         {
-          "id": "fabric-2",
-          "name": "Chanderi charm",
+          "id": "fabric-3",
+          "name": "Cotton classics",
+          "text": "",
+          "badge": "",
+          "link": "/",
+          "image": "/uploads/pixabay-4762352.webp",
+          "images": [],
+          "colors": "",
+          "sizes": "",
+          "stock": "",
+          "details": "",
+          "shipping": "",
+          "specs": "",
+          "createdAt": 0
+        },
+        {
+          "id": "fabric-4",
+          "name": "Silk stories",
           "text": "",
           "badge": "",
           "link": "/",
@@ -213,36 +251,7 @@
           "stock": "",
           "details": "",
           "shipping": "",
-          "createdAt": 0
-        },
-        {
-          "id": "fabric-3",
-          "name": "Cotton classics",
-          "text": "",
-          "badge": "",
-          "link": "/",
-          "image": "/uploads/pixabay-4419738.webp",
-          "images": [],
-          "colors": "",
-          "sizes": "",
-          "stock": "",
-          "details": "",
-          "shipping": "",
-          "createdAt": 0
-        },
-        {
-          "id": "fabric-4",
-          "name": "Silk stories",
-          "text": "",
-          "badge": "",
-          "link": "/",
-          "image": "/uploads/pixabay-1050930.webp",
-          "images": [],
-          "colors": "",
-          "sizes": "",
-          "stock": "",
-          "details": "",
-          "shipping": "",
+          "specs": "",
           "createdAt": 0
         }
       ],
@@ -280,6 +289,22 @@
           "text": "Rich weaves crafted for grand celebrations.",
           "badge": "",
           "link": "/",
+          "image": "/uploads/pixabay-1050930.webp",
+          "images": [],
+          "colors": "",
+          "sizes": "",
+          "stock": "",
+          "details": "",
+          "shipping": "",
+          "specs": "",
+          "createdAt": 0
+        },
+        {
+          "id": "sarees-1",
+          "name": "Semi silk saree",
+          "text": "A perfect blend of tradition and comfort.",
+          "badge": "",
+          "link": "/",
           "image": "/uploads/pixabay-7603569.webp",
           "images": [],
           "colors": "",
@@ -287,12 +312,13 @@
           "stock": "",
           "details": "",
           "shipping": "",
+          "specs": "",
           "createdAt": 0
         },
         {
-          "id": "sarees-1",
-          "name": "Semi silk saree",
-          "text": "A perfect blend of tradition and comfort.",
+          "id": "sarees-2",
+          "name": "Kanjivaram saree",
+          "text": "Heritage weaves for a royal you.",
           "badge": "",
           "link": "/",
           "image": "/uploads/pixabay-1050936.webp",
@@ -302,21 +328,7 @@
           "stock": "",
           "details": "",
           "shipping": "",
-          "createdAt": 0
-        },
-        {
-          "id": "sarees-2",
-          "name": "Kanjivaram saree",
-          "text": "Heritage weaves for a royal you.",
-          "badge": "",
-          "link": "/",
-          "image": "/uploads/pixabay-10280888.webp",
-          "images": [],
-          "colors": "",
-          "sizes": "",
-          "stock": "",
-          "details": "",
-          "shipping": "",
+          "specs": "",
           "createdAt": 0
         }
       ],
@@ -361,6 +373,7 @@
           "stock": "",
           "details": "",
           "shipping": "",
+          "specs": "",
           "createdAt": 0
         },
         {
@@ -376,6 +389,7 @@
           "stock": "",
           "details": "",
           "shipping": "",
+          "specs": "",
           "createdAt": 0
         }
       ],
@@ -406,6 +420,7 @@
           "stock": "",
           "details": "",
           "shipping": "",
+          "specs": "",
           "createdAt": 0
         },
         {
@@ -421,6 +436,7 @@
           "stock": "",
           "details": "",
           "shipping": "",
+          "specs": "",
           "createdAt": 0
         },
         {
@@ -436,6 +452,7 @@
           "stock": "",
           "details": "",
           "shipping": "",
+          "specs": "",
           "createdAt": 0
         }
       ],
@@ -453,7 +470,7 @@
       "text": "",
       "button": "",
       "link": "/",
-      "image": "",
+      "image": "/uploads/pixabay-1505407.webp",
       "items": [
         {
           "id": "new-0",
@@ -461,13 +478,19 @@
           "text": "",
           "badge": "",
           "link": "/",
-          "image": "/uploads/pixabay-6916475.webp",
-          "images": [],
+          "image": "/uploads/pixabay-7600007.webp",
+          "images": [
+            "/uploads/pixabay-6916475.webp",
+            "/uploads/pixabay-1505415.webp",
+            "/uploads/pixabay-8011886.webp",
+            "/uploads/pixabay-4762352.webp"
+          ],
           "colors": "",
           "sizes": "",
           "stock": "",
           "details": "",
           "shipping": "",
+          "specs": "",
           "createdAt": 0
         },
         {
@@ -477,12 +500,18 @@
           "badge": "",
           "link": "/",
           "image": "/uploads/pixabay-7405415.webp",
-          "images": [],
+          "images": [
+            "/uploads/pixabay-787690.webp",
+            "/uploads/pixabay-7729639.webp",
+            "/uploads/pixabay-6916475.webp",
+            "/uploads/pixabay-7600007.webp"
+          ],
           "colors": "Red,Green",
           "sizes": "S,M,L",
           "stock": "5",
           "details": "",
           "shipping": "",
+          "specs": "",
           "createdAt": 0
         },
         {
@@ -492,12 +521,18 @@
           "badge": "",
           "link": "/",
           "image": "/uploads/pixabay-787690.webp",
-          "images": [],
+          "images": [
+            "/uploads/pixabay-4736670.webp",
+            "/uploads/pixabay-10197917.webp",
+            "/uploads/pixabay-4762352.webp",
+            "/uploads/pixabay-7623949.webp"
+          ],
           "colors": "",
           "sizes": "",
           "stock": "",
           "details": "",
           "shipping": "",
+          "specs": "",
           "createdAt": 0
         },
         {
@@ -506,13 +541,19 @@
           "text": "Rs. 1,500.00",
           "badge": "",
           "link": "/",
-          "image": "/uploads/pixabay-1505415.webp",
-          "images": [],
+          "image": "/uploads/pixabay-9417377.webp",
+          "images": [
+            "/uploads/pixabay-7600007.webp",
+            "/uploads/pixabay-2650276.webp",
+            "/uploads/pixabay-2354803.webp",
+            "/uploads/pixabay-7074334.webp"
+          ],
           "colors": "",
           "sizes": "",
           "stock": "",
           "details": "",
           "shipping": "",
+          "specs": "",
           "createdAt": 0
         },
         {
@@ -521,13 +562,19 @@
           "text": "",
           "badge": "",
           "link": "/",
-          "image": "/uploads/pixabay-7600007.webp",
-          "images": [],
+          "image": "/uploads/pixabay-2650276.webp",
+          "images": [
+            "/uploads/pixabay-5576796.webp",
+            "/uploads/pixabay-8325810.webp",
+            "/uploads/pixabay-7987746.webp",
+            "/uploads/pixabay-4419738.webp"
+          ],
           "colors": "",
           "sizes": "",
           "stock": "",
           "details": "",
           "shipping": "",
+          "specs": "",
           "createdAt": 0
         },
         {
@@ -537,12 +584,18 @@
           "badge": "",
           "link": "/",
           "image": "/uploads/pixabay-7729639.webp",
-          "images": [],
+          "images": [
+            "/uploads/pixabay-5170730.webp",
+            "/uploads/pixabay-8011886.webp",
+            "/uploads/pixabay-8096424.webp",
+            "/uploads/pixabay-6893225.webp"
+          ],
           "colors": "",
           "sizes": "",
           "stock": "",
           "details": "",
           "shipping": "",
+          "specs": "",
           "createdAt": 0
         },
         {
@@ -551,13 +604,19 @@
           "text": "",
           "badge": "",
           "link": "/",
-          "image": "/uploads/pixabay-2650276.webp",
-          "images": [],
+          "image": "/uploads/pixabay-2354803.webp",
+          "images": [
+            "/uploads/pixabay-2641428.webp",
+            "/uploads/pixabay-4419744.webp",
+            "/uploads/pixabay-852452.webp",
+            "/uploads/pixabay-8065649.webp"
+          ],
           "colors": "",
           "sizes": "",
           "stock": "",
           "details": "",
           "shipping": "",
+          "specs": "",
           "createdAt": 0
         }
       ],
@@ -573,7 +632,7 @@
       "text": "",
       "button": "",
       "link": "/",
-      "image": "/uploads/pixabay-8298204.webp",
+      "image": "/uploads/pixabay-8060193.webp",
       "items": [
         {
           "id": "unstitched-0",
@@ -581,13 +640,19 @@
           "text": "",
           "badge": "Sold Out",
           "link": "/",
-          "image": "/uploads/pixabay-9589653.webp",
-          "images": [],
+          "image": "/uploads/pixabay-10280888.webp",
+          "images": [
+            "/uploads/pixabay-8298204.webp",
+            "/uploads/pixabay-9589653.webp",
+            "/uploads/pixabay-2306851.webp",
+            "/uploads/pixabay-1050929.webp"
+          ],
           "colors": "Red,Green",
           "sizes": "S,M,l",
           "stock": "10",
           "details": "",
           "shipping": "",
+          "specs": "",
           "createdAt": 0
         }
       ],
@@ -603,7 +668,7 @@
       "text": "",
       "button": "",
       "link": "/",
-      "image": "/uploads/pixabay-1505415.webp",
+      "image": "/uploads/pixabay-1505407.webp",
       "items": [],
       "source": "",
       "picks": [],
@@ -617,7 +682,7 @@
       "text": "",
       "button": "",
       "link": "/",
-      "image": "/uploads/pixabay-8011886.webp",
+      "image": "/uploads/pixabay-599611.webp",
       "items": [
         {
           "id": "best-2",
@@ -625,13 +690,19 @@
           "text": "",
           "badge": "",
           "link": "/",
-          "image": "/uploads/pixabay-9417377.webp",
-          "images": [],
+          "image": "/uploads/pixabay-7074334.webp",
+          "images": [
+            "/uploads/pixabay-7650038.webp",
+            "/uploads/pixabay-7074317.webp",
+            "/uploads/pixabay-6910712.webp",
+            "/uploads/pixabay-6976433.webp"
+          ],
           "colors": "",
           "sizes": "",
           "stock": "",
           "details": "",
           "shipping": "",
+          "specs": "",
           "createdAt": 0
         },
         {
@@ -640,13 +711,19 @@
           "text": "",
           "badge": "Sold Out",
           "link": "/",
-          "image": "/uploads/pixabay-2354803.webp",
-          "images": [],
+          "image": "/uploads/pixabay-5576796.webp",
+          "images": [
+            "/uploads/pixabay-852451.webp",
+            "/uploads/pixabay-6893222.webp",
+            "/uploads/pixabay-8439603.webp",
+            "/uploads/pixabay-8253239.webp"
+          ],
           "colors": "",
           "sizes": "",
           "stock": "",
           "details": "",
           "shipping": "",
+          "specs": "",
           "createdAt": 0
         },
         {
@@ -655,13 +732,19 @@
           "text": "",
           "badge": "Sold Out",
           "link": "/",
-          "image": "/uploads/pixabay-7074334.webp",
-          "images": [],
+          "image": "/uploads/pixabay-8325810.webp",
+          "images": [
+            "/uploads/pixabay-10499067.webp",
+            "/uploads/pixabay-10222434.webp",
+            "/uploads/pixabay-701050.webp",
+            "/uploads/pixabay-10269735.webp"
+          ],
           "colors": "",
           "sizes": "",
           "stock": "",
           "details": "",
           "shipping": "",
+          "specs": "",
           "createdAt": 0
         },
         {
@@ -670,13 +753,19 @@
           "text": "",
           "badge": "",
           "link": "/",
-          "image": "/uploads/pixabay-5576796.webp",
-          "images": [],
+          "image": "/uploads/pixabay-7987746.webp",
+          "images": [
+            "/uploads/pixabay-6146369.webp",
+            "/uploads/pixabay-7891817.webp",
+            "/uploads/pixabay-6004282.webp",
+            "/uploads/pixabay-6004286.webp"
+          ],
           "colors": "",
           "sizes": "",
           "stock": "",
           "details": "",
           "shipping": "",
+          "specs": "",
           "createdAt": 0
         }
       ],
@@ -692,7 +781,7 @@
       "text": "",
       "button": "",
       "link": "/",
-      "image": "/uploads/pixabay-8325810.webp",
+      "image": "/uploads/pixabay-5595847.webp",
       "items": [],
       "source": "",
       "picks": [],
@@ -706,7 +795,7 @@
       "text": "",
       "button": "",
       "link": "/",
-      "image": "/uploads/pixabay-2306851.webp",
+      "image": "/uploads/pixabay-5558301.webp",
       "items": [],
       "source": "",
       "picks": [],
@@ -720,7 +809,7 @@
       "text": "",
       "button": "",
       "link": "/",
-      "image": "/uploads/pixabay-1050929.webp",
+      "image": "/uploads/pixabay-4491672.webp",
       "items": [],
       "source": "",
       "picks": [],
@@ -734,7 +823,7 @@
       "text": "",
       "button": "",
       "link": "/",
-      "image": "/uploads/pixabay-4419738.webp",
+      "image": "/uploads/pixabay-8679327.webp",
       "items": [],
       "source": "",
       "picks": [],
@@ -748,7 +837,7 @@
       "text": "",
       "button": "",
       "link": "/",
-      "image": "/uploads/pixabay-1050930.webp",
+      "image": "/uploads/pixabay-622373.webp",
       "items": [],
       "source": "",
       "picks": [],
@@ -762,7 +851,7 @@
       "text": "",
       "button": "",
       "link": "/",
-      "image": "/uploads/pixabay-7603569.webp",
+      "image": "/uploads/pixabay-5443920.webp",
       "items": [],
       "source": "",
       "picks": [],
@@ -776,7 +865,7 @@
       "text": "",
       "button": "",
       "link": "/",
-      "image": "/uploads/pixabay-1050936.webp",
+      "image": "/uploads/pixabay-5450103.webp",
       "items": [],
       "source": "",
       "picks": [],
@@ -790,7 +879,7 @@
       "text": "",
       "button": "",
       "link": "/",
-      "image": "/uploads/pixabay-10280888.webp",
+      "image": "/uploads/pixabay-8026402.webp",
       "items": [],
       "source": "",
       "picks": [],
@@ -807,12 +896,7 @@
     {
       "label": "New arrivals",
       "link": "/",
-      "columns": [
-        {
-          "heading": "",
-          "links": []
-        }
-      ]
+      "columns": []
     },
     {
       "label": "Shop",

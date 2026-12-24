@@ -46,7 +46,6 @@ export default async function Product({ params, searchParams }: {
         <p>Worldwide Shipping Available</p>
         {stock !== null && stock <= 5 && <p>{stock > 0 ? `Low stock - ${stock} items left` : 'Sold out'}</p>}
         <button disabled>Add to cart</button>
-        <button disabled className="buy">Buy it now</button>
         <details open><summary>Description and Care</summary>
           {item.details && <p>{item.details}</p>}
           <dl className="specs">{specRows(item.specs).map(r => <div key={r.label}><dt>{r.label}</dt><dd>{r.value || '—'}</dd></div>)}</dl>

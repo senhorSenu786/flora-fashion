@@ -1,5 +1,5 @@
 // Fills EMPTY images with free Pixabay stock photos for demos, saved into public/uploads. Never replaces your own images.
-import { copyFile, mkdir, readFile, writeFile } from 'node:fs/promises';
+import { copyFile, mkdir, readdir, readFile, unlink, writeFile } from 'node:fs/promises';
 import sharp from 'sharp';
 
 const key = process.env.PIXABAY_API_KEY;
@@ -16,6 +16,7 @@ const topic = name => /lehenga|gown/i.test(name) ? 'indian dress woman'
   : /saree|silk|banarasi|chanderi/i.test(name) ? 'saree woman' : 'indian fashion woman';
 const fallback = 'saree woman';
 
+const rejected = new Set((await readFile('data/rejected-photos.txt', 'utf8').catch(() => '')).split('\n'));
 const cache = new Map(), used = new Map();
 async function photo(name, wide) {
   const query = topic(name), id = `${query}|${wide}`;
@@ -30,7 +31,7 @@ async function photo(name, wide) {
       const again = await fetch(`https://pixabay.com/api/?${params}`);
       hits = again.ok ? (await again.json()).hits : [];
     }
-    cache.set(id, hits);
+    cache.set(id, hits.filter(h => !rejected.has(String(h.id))));
   }
   const list = cache.get(id), n = used.get(id) ?? 0;
   used.set(id, n + 1);
@@ -60,8 +61,20 @@ for (const s of site.sections) {
 }
 for (const c of site.collections) {
   await fill(c, c.title, true);
-  for (const x of c.items) await fill(x, `${x.name} ${c.title}`);
+  for (const x of c.items) {
+    x.images ??= [];
+    await fill(x, `${x.name} ${c.title}`);
+    // Two extra photos so the product page slider has something to slide.
+    for (let i = 0; x.images.length < 4 && i < 8; i++) {
+      const extra = await photo(`${x.name} ${c.title}`);
+      if (extra && extra !== x.image && !x.images.includes(extra)) { x.images.push(extra); count++; }
+    }
+  }
 }
 await copyFile(file, 'data/site.backup.json');
 await writeFile(file, JSON.stringify(site, null, 2));
 console.log(`Added ${count} photos. Previous content saved in data/site.backup.json`);
+// Delete downloaded demo photos that nothing uses any more.
+const json = JSON.stringify(site);
+for (const f of await readdir('public/uploads').catch(() => []))
+  if (f.startsWith('pixabay-') && !json.includes(f)) await unlink(`public/uploads/${f}`);
