@@ -1,8 +1,9 @@
 'use server';
 import { revalidatePath } from 'next/cache';
 import { redirect } from 'next/navigation';
+import { cookies } from 'next/headers';
 import { getSite, removeUnused, saveImage, saveSite } from '@/features/home/store';
-import { types, type Site } from '@/features/home/schema';
+import { types, type Item, type Site } from '@/features/home/schema';
 import { safeLink, slug } from '@/features/home/menu';
 import { defaults } from '@/features/home/defaults';
 
@@ -40,13 +41,19 @@ export async function addSection(f: FormData) {
   const type = types.find(t => t === get(f, 'type'));
   const title = get(f, 'title');
   if (!type || !title) return;
-  site.sections.push({ id: crypto.randomUUID(), type, title, text: '', button: '', link: '/', image: '', items: [] });
+  site.sections.push({ id: crypto.randomUUID(), type, title, text: '', button: '', link: '/', image: '', items: [], source: '', picks: [], hidden: false, limit: 0 });
   await commit(site);
 }
 export async function saveLogo(f: FormData) {
   const site = await load();
   const old = site.logo;
   site.logo = await nextImage(f, old);
+  if (f.has('source')) {
+    s.source = get(f, 'source');
+    s.picks = f.getAll('pick').map(String);
+  }
+  if (f.has('limit')) s.limit = Math.max(0, Math.floor(Number(get(f, 'limit'))) || 0);
+  if (f.has('visibility')) s.hidden = f.has('hidden');
   await commit(site, [old]);
 }
 export async function addCollection(f: FormData) {
@@ -54,7 +61,7 @@ export async function addCollection(f: FormData) {
   const title = get(f, 'title');
   const id = slug(title);
   if (!id || [...site.sections, ...site.collections].some(s => s.id === id)) return;
-  site.collections.push({ id, type: 'products', title, text: '', button: '', link: '/', image: '', items: [] });
+  site.collections.push({ id, type: 'products', title, text: '', button: '', link: '/', image: '', items: [], source: '', picks: [], hidden: false, limit: 0 });
   await commit(site);
 }
 export async function saveSection(f: FormData) {
@@ -80,34 +87,21 @@ export async function removeSection(f: FormData) {
   const site = await load();
   const s = find(site, f);
   if (!s) return;
+  if (site.collections.includes(s) && s.items.length) redirect('/admin?tab=categories&error=used');
   site.sections = site.sections.filter(x => x !== s);
   site.collections = site.collections.filter(x => x !== s);
   await commit(site, [s.image, ...s.items.flatMap(x => [x.image, ...x.images])]);
 }
 export async function addItem(f: FormData) {
   const site = await load();
-  find(site, f)?.items.push({ id: crypto.randomUUID(), name: 'New item', text: '', badge: '', link: '/', image: '', images: [], colors: '', sizes: '', stock: '', details: '', shipping: '' });
+  find(site, f)?.items.push({ id: crypto.randomUUID(), name: 'New item', text: '', badge: '', link: '/', image: '', images: [], colors: '', sizes: '', stock: '', details: '', shipping: '', createdAt: 0 });
   await commit(site);
 }
 export async function saveItem(f: FormData) {
   const site = await load();
   const item = find(site, f)?.items.find(x => x.id === get(f, 'item'));
   if (!item) return;
-  const old = item.image;
-  item.image = await nextImage(f, old);
-  Object.assign(item, { name: get(f, 'name'), text: get(f, 'text'), badge: get(f, 'badge'), link: safeLink(get(f, 'link')) });
-  const removed = item.images.filter((_, i) => f.get(`drop${i}`));
-  item.images = item.images.filter(x => !removed.includes(x));
-  for (const extra of f.getAll('gallery')) {
-    if (!(extra instanceof File) || extra.size === 0) continue;
-    const saved = await saveImage(extra);
-    if (!saved) redirect('/admin?error=image');
-    item.images.push(saved);
-  }
-  const galleryUrl = get(f, 'galleryUrl');
-  if (galleryUrl) item.images.push(httpsLink(galleryUrl));
-  for (const k of ['colors', 'sizes', 'stock', 'details', 'shipping'] as const) if (f.has(k)) item[k] = get(f, k);
-  await commit(site, [old, ...removed]);
+  await applyItem(site, item, f);
 }
 export async function removeItem(f: FormData) {
   const site = await load();
@@ -151,4 +145,45 @@ export async function editMenu(f: FormData) {
 export async function reset() {
   await load();
   await commit(structuredClone(defaults));
+}
+
+export async function addProduct(f: FormData) {
+  const site = await load();
+  const category = site.collections.find(c => c.id === get(f, 'category'));
+  if (!category || !get(f, 'name')) return;
+  const item: Item = { id: crypto.randomUUID(), name: '', text: '', badge: '', link: '/', image: '',
+    images: [], colors: '', sizes: '', stock: '', details: '', shipping: '', createdAt: Date.now() };
+  category.items.push(item);
+  await applyItem(site, item, f);
+}
+export async function moveProduct(f: FormData) {
+  const site = await load();
+  const from = find(site, f);
+  const to = site.collections.find(c => c.id === get(f, 'category'));
+  const item = from?.items.find(x => x.id === get(f, 'item'));
+  if (!from || !to || !item || from === to) return;
+  from.items = from.items.filter(x => x !== item);
+  to.items.push(item);
+  await commit(site);
+}
+export async function setTheme(f: FormData) {
+  (await cookies()).set('admin-theme', get(f, 'theme') === 'dark' ? 'dark' : 'light', { path: '/admin', maxAge: 31536000, sameSite: 'lax' });
+}
+
+async function applyItem(site: Site, item: Item, f: FormData) {
+  const old = item.image;
+  item.image = await nextImage(f, old);
+  Object.assign(item, { name: get(f, 'name'), text: get(f, 'text'), badge: get(f, 'badge'), link: safeLink(get(f, 'link')) });
+  const removed = item.images.filter((_, i) => f.get(`drop${i}`));
+  item.images = item.images.filter(x => !removed.includes(x));
+  for (const extra of f.getAll('gallery')) {
+    if (!(extra instanceof File) || extra.size === 0) continue;
+    const saved = await saveImage(extra);
+    if (!saved) redirect('/admin?error=image');
+    item.images.push(saved);
+  }
+  const galleryUrl = get(f, 'galleryUrl');
+  if (galleryUrl) item.images.push(httpsLink(galleryUrl));
+  for (const k of ['colors', 'sizes', 'stock', 'details', 'shipping'] as const) if (f.has(k)) item[k] = get(f, k);
+  await commit(site, [old, ...removed]);
 }

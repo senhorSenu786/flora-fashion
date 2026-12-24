@@ -16,7 +16,7 @@ export function Block({ s }: { s: Section }) {
       <h2>{s.title}</h2>
       {s.text && <p>{s.text}</p>}
       {s.type !== 'cards' && button}
-      <ul>{s.items.map(x => (
+      <ul>{s.items.slice(0, s.limit || s.items.length).map(x => (
         <li key={x.id}><a href={s.type === 'products' ? `/product/${x.id}` : hrefFor(x.link, x.name)}>
           {!['testimonials', 'features'].includes(s.type) && <span className="photo" style={bg(x.image)} />}
           {s.type === 'features' && x.image && <img src={x.image} alt="" width={56} />}
@@ -61,3 +61,13 @@ export const Header = ({ menu, logo }: { menu: Menu; logo: string }) => (
   <><p className="notice">Worldwide Shipping Available</p>
     <header><a href="/"><Logo src={logo} /></a><label className="burger"><input type="checkbox" />☰ Menu</label><Nav menu={menu} /></header></>
 );
+// Product sections only choose which products to show; the products live in categories.
+export function resolve(s: Section, categories: Section[]): Section {
+  if (s.type !== 'products') return s;
+  const all = categories.flatMap(c => c.items);
+  const items = s.source === 'all' ? all
+    : s.source === 'latest' ? [...all].sort((a, b) => b.createdAt - a.createdAt)
+    : !s.source || s.source === 'picked' ? s.picks.flatMap(id => all.find(x => x.id === id) ?? [])
+    : categories.find(c => c.id === s.source)?.items ?? [];
+  return { ...s, items };
+}

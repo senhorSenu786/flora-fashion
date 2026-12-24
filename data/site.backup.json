@@ -1,0 +1,889 @@
+{
+  "logo": "/uploads/fa2979a4-de79-4576-9b3e-184e018b9493.webp",
+  "sections": [
+    {
+      "id": "hero",
+      "type": "hero",
+      "title": "Dressed in tradition. Styled for today.",
+      "text": "From everyday elegance to special occasion styles, find your Flora favourite.",
+      "button": "Shop now",
+      "link": "/",
+      "image": "/uploads/pixabay-3064633.webp",
+      "items": []
+    },
+    {
+      "id": "new",
+      "type": "products",
+      "title": "New arrivals",
+      "text": "",
+      "button": "View all",
+      "link": "/",
+      "image": "",
+      "items": [
+        {
+          "id": "new-0",
+          "name": "Crape co-ords",
+          "text": "",
+          "badge": "",
+          "link": "/",
+          "image": "/uploads/pixabay-4983587.webp",
+          "images": [],
+          "colors": "",
+          "sizes": "",
+          "stock": "",
+          "details": "",
+          "shipping": ""
+        },
+        {
+          "id": "new-1",
+          "name": "Hand worked aline top and dupatta",
+          "text": "Rs. 1,095.00",
+          "badge": "",
+          "link": "/",
+          "image": "/uploads/pixabay-2605536.webp",
+          "images": [],
+          "colors": "Red,Green",
+          "sizes": "S,M,L",
+          "stock": "5",
+          "details": "",
+          "shipping": ""
+        },
+        {
+          "id": "new-2",
+          "name": "Hand worked slitted top and dupatta",
+          "text": "",
+          "badge": "",
+          "link": "/",
+          "image": "/uploads/pixabay-2605605.webp",
+          "images": [],
+          "colors": "",
+          "sizes": "",
+          "stock": "",
+          "details": "",
+          "shipping": ""
+        },
+        {
+          "id": "new-3",
+          "name": "Crepe kaftan tops",
+          "text": "Rs. 1,500.00",
+          "badge": "",
+          "link": "/",
+          "image": "/uploads/pixabay-1746571.webp",
+          "images": [],
+          "colors": "",
+          "sizes": "",
+          "stock": "",
+          "details": "",
+          "shipping": ""
+        }
+      ]
+    },
+    {
+      "id": "cat",
+      "type": "categories",
+      "title": "Shop by category",
+      "text": "",
+      "button": "",
+      "link": "/",
+      "image": "",
+      "items": [
+        {
+          "id": "cat-0",
+          "name": "Saree",
+          "text": "",
+          "badge": "",
+          "link": "/",
+          "image": "/uploads/pixabay-10499067.webp",
+          "images": [],
+          "colors": "",
+          "sizes": "",
+          "stock": "",
+          "details": "",
+          "shipping": ""
+        },
+        {
+          "id": "cat-1",
+          "name": "Lehengas",
+          "text": "",
+          "badge": "",
+          "link": "/",
+          "image": "/uploads/pixabay-10499067.webp",
+          "images": [],
+          "colors": "",
+          "sizes": "",
+          "stock": "",
+          "details": "",
+          "shipping": ""
+        },
+        {
+          "id": "cat-2",
+          "name": "Salwar suits",
+          "text": "",
+          "badge": "",
+          "link": "/",
+          "image": "/uploads/pixabay-1746573.webp",
+          "images": [],
+          "colors": "",
+          "sizes": "",
+          "stock": "",
+          "details": "",
+          "shipping": ""
+        },
+        {
+          "id": "cat-3",
+          "name": "Kurtis",
+          "text": "",
+          "badge": "",
+          "link": "/",
+          "image": "/uploads/pixabay-4986622.webp",
+          "images": [],
+          "colors": "",
+          "sizes": "",
+          "stock": "",
+          "details": "",
+          "shipping": ""
+        }
+      ]
+    },
+    {
+      "id": "best",
+      "type": "products",
+      "title": "Best sellers",
+      "text": "",
+      "button": "View all",
+      "link": "/",
+      "image": "",
+      "items": [
+        {
+          "id": "best-0",
+          "name": "Hand worked long tops",
+          "text": "",
+          "badge": "",
+          "link": "/",
+          "image": "/uploads/pixabay-5409760.webp",
+          "images": [],
+          "colors": "",
+          "sizes": "",
+          "stock": "",
+          "details": "",
+          "shipping": ""
+        },
+        {
+          "id": "best-1",
+          "name": "Semi raw silk top and dupatta",
+          "text": "",
+          "badge": "",
+          "link": "/",
+          "image": "/uploads/pixabay-2605200.webp",
+          "images": [],
+          "colors": "",
+          "sizes": "",
+          "stock": "",
+          "details": "",
+          "shipping": ""
+        },
+        {
+          "id": "best-2",
+          "name": "Unstitched salwar suits",
+          "text": "",
+          "badge": "",
+          "link": "/",
+          "image": "/uploads/pixabay-5038768.webp",
+          "images": [],
+          "colors": "",
+          "sizes": "",
+          "stock": "",
+          "details": "",
+          "shipping": ""
+        },
+        {
+          "id": "best-3",
+          "name": "Anarkali tops",
+          "text": "",
+          "badge": "",
+          "link": "/",
+          "image": "/uploads/pixabay-5409763.webp",
+          "images": [],
+          "colors": "",
+          "sizes": "",
+          "stock": "",
+          "details": "",
+          "shipping": ""
+        }
+      ]
+    },
+    {
+      "id": "sale",
+      "type": "banner",
+      "title": "Festive fashion sale",
+      "text": "Up to 50% off on sarees, lehengas & ethnic styles",
+      "button": "Shop the sale",
+      "link": "/",
+      "image": "/uploads/pixabay-5993762.webp",
+      "items": []
+    },
+    {
+      "id": "unstitched",
+      "type": "products",
+      "title": "The art of unstitched elegance",
+      "text": "",
+      "button": "View all",
+      "link": "/",
+      "image": "",
+      "items": [
+        {
+          "id": "unstitched-0",
+          "name": "Silk saree",
+          "text": "",
+          "badge": "Sold Out",
+          "link": "/",
+          "image": "/uploads/pixabay-6617238.webp",
+          "images": [],
+          "colors": "Red,Green",
+          "sizes": "S,M,l",
+          "stock": "10",
+          "details": "",
+          "shipping": ""
+        },
+        {
+          "id": "unstitched-1",
+          "name": "Embroidered suit material",
+          "text": "",
+          "badge": "Sold Out",
+          "link": "/",
+          "image": "/uploads/pixabay-6555928.webp",
+          "images": [],
+          "colors": "",
+          "sizes": "",
+          "stock": "",
+          "details": "",
+          "shipping": ""
+        },
+        {
+          "id": "unstitched-2",
+          "name": "Brown suit material",
+          "text": "",
+          "badge": "Sold Out",
+          "link": "/",
+          "image": "/uploads/pixabay-10499067.webp",
+          "images": [],
+          "colors": "",
+          "sizes": "",
+          "stock": "",
+          "details": "",
+          "shipping": ""
+        },
+        {
+          "id": "unstitched-3",
+          "name": "Red suit material",
+          "text": "",
+          "badge": "",
+          "link": "/",
+          "image": "/uploads/pixabay-8334283.webp",
+          "images": [],
+          "colors": "",
+          "sizes": "",
+          "stock": "",
+          "details": "",
+          "shipping": ""
+        }
+      ]
+    },
+    {
+      "id": "fabric",
+      "type": "categories",
+      "title": "The fabric edit",
+      "text": "",
+      "button": "",
+      "link": "/",
+      "image": "",
+      "items": [
+        {
+          "id": "fabric-0",
+          "name": "Chikankari elegance",
+          "text": "",
+          "badge": "",
+          "link": "/",
+          "image": "/uploads/pixabay-10075296.webp",
+          "images": [],
+          "colors": "",
+          "sizes": "",
+          "stock": "",
+          "details": "",
+          "shipping": ""
+        },
+        {
+          "id": "fabric-1",
+          "name": "Banarasi heritage",
+          "text": "",
+          "badge": "",
+          "link": "/",
+          "image": "/uploads/pixabay-8334283.webp",
+          "images": [],
+          "colors": "",
+          "sizes": "",
+          "stock": "",
+          "details": "",
+          "shipping": ""
+        },
+        {
+          "id": "fabric-2",
+          "name": "Chanderi charm",
+          "text": "",
+          "badge": "",
+          "link": "/",
+          "image": "/uploads/pixabay-10427763.webp",
+          "images": [],
+          "colors": "",
+          "sizes": "",
+          "stock": "",
+          "details": "",
+          "shipping": ""
+        },
+        {
+          "id": "fabric-3",
+          "name": "Cotton classics",
+          "text": "",
+          "badge": "",
+          "link": "/",
+          "image": "/uploads/pixabay-6617238.webp",
+          "images": [],
+          "colors": "",
+          "sizes": "",
+          "stock": "",
+          "details": "",
+          "shipping": ""
+        },
+        {
+          "id": "fabric-4",
+          "name": "Silk stories",
+          "text": "",
+          "badge": "",
+          "link": "/",
+          "image": "/uploads/pixabay-10136060.webp",
+          "images": [],
+          "colors": "",
+          "sizes": "",
+          "stock": "",
+          "details": "",
+          "shipping": ""
+        }
+      ]
+    },
+    {
+      "id": "story",
+      "type": "story",
+      "title": "Flora Fashion",
+      "text": "Add your brand story here: when you started, where your stores are and what you sell.",
+      "button": "Read more",
+      "link": "/",
+      "image": "/uploads/pixabay-2288068.webp",
+      "items": []
+    },
+    {
+      "id": "sarees",
+      "type": "cards",
+      "title": "The saree edit",
+      "text": "Curated drapes for weddings, festivities, and timeless celebrations.",
+      "button": "Shop now",
+      "link": "/",
+      "image": "",
+      "items": [
+        {
+          "id": "sarees-0",
+          "name": "Banarasi sarees",
+          "text": "Rich weaves crafted for grand celebrations.",
+          "badge": "",
+          "link": "/",
+          "image": "/uploads/pixabay-3795489.webp",
+          "images": [],
+          "colors": "",
+          "sizes": "",
+          "stock": "",
+          "details": "",
+          "shipping": ""
+        },
+        {
+          "id": "sarees-1",
+          "name": "Semi silk saree",
+          "text": "A perfect blend of tradition and comfort.",
+          "badge": "",
+          "link": "/",
+          "image": "/uploads/pixabay-2722656.webp",
+          "images": [],
+          "colors": "",
+          "sizes": "",
+          "stock": "",
+          "details": "",
+          "shipping": ""
+        },
+        {
+          "id": "sarees-2",
+          "name": "Kanjivaram saree",
+          "text": "Heritage weaves for a royal you.",
+          "badge": "",
+          "link": "/",
+          "image": "/uploads/pixabay-5719921.webp",
+          "images": [],
+          "colors": "",
+          "sizes": "",
+          "stock": "",
+          "details": "",
+          "shipping": ""
+        }
+      ]
+    },
+    {
+      "id": "grand",
+      "type": "banner",
+      "title": "Grand festive edit",
+      "text": "Exclusive offers on premium ethnic styles",
+      "button": "Shop the sale",
+      "link": "/",
+      "image": "/uploads/pixabay-1692849.webp",
+      "items": []
+    },
+    {
+      "id": "reviews",
+      "type": "testimonials",
+      "title": "Testimonials",
+      "text": "",
+      "button": "",
+      "link": "/",
+      "image": "",
+      "items": [
+        {
+          "id": "reviews-0",
+          "name": "Customer name",
+          "text": "Replace with a real customer review.",
+          "badge": "",
+          "link": "/",
+          "image": "",
+          "images": [],
+          "colors": "",
+          "sizes": "",
+          "stock": "",
+          "details": "",
+          "shipping": ""
+        },
+        {
+          "id": "reviews-1",
+          "name": "Customer name",
+          "text": "Replace with a real customer review.",
+          "badge": "",
+          "link": "/",
+          "image": "",
+          "images": [],
+          "colors": "",
+          "sizes": "",
+          "stock": "",
+          "details": "",
+          "shipping": ""
+        }
+      ]
+    },
+    {
+      "id": "features",
+      "type": "features",
+      "title": "Why shop with us",
+      "text": "",
+      "button": "",
+      "link": "/",
+      "image": "",
+      "items": [
+        {
+          "id": "features-0",
+          "name": "Worldwide shipping",
+          "text": "Delivering your favourite styles safely across the globe.",
+          "badge": "",
+          "link": "/",
+          "image": "",
+          "images": [],
+          "colors": "",
+          "sizes": "",
+          "stock": "",
+          "details": "",
+          "shipping": ""
+        },
+        {
+          "id": "features-1",
+          "name": "Premium quality",
+          "text": "Carefully curated ethnic styles.",
+          "badge": "",
+          "link": "/",
+          "image": "",
+          "images": [],
+          "colors": "",
+          "sizes": "",
+          "stock": "",
+          "details": "",
+          "shipping": ""
+        },
+        {
+          "id": "features-2",
+          "name": "Secure payments",
+          "text": "Safe and trusted payment options.",
+          "badge": "",
+          "link": "/",
+          "image": "",
+          "images": [],
+          "colors": "",
+          "sizes": "",
+          "stock": "",
+          "details": "",
+          "shipping": ""
+        }
+      ]
+    }
+  ],
+  "collections": [],
+  "header": [
+    {
+      "label": "Home",
+      "link": "/",
+      "columns": []
+    },
+    {
+      "label": "New arrivals",
+      "link": "/",
+      "columns": []
+    },
+    {
+      "label": "Shop",
+      "link": "/",
+      "columns": [
+        {
+          "heading": "Sarees",
+          "links": [
+            {
+              "label": "All Sarees",
+              "link": "/"
+            },
+            {
+              "label": "Kanjivaram Sarees",
+              "link": "/"
+            },
+            {
+              "label": "Designer Sarees",
+              "link": "/"
+            },
+            {
+              "label": "Soft Silk Sarees",
+              "link": "/"
+            },
+            {
+              "label": "Semi Silk Sarees",
+              "link": "/"
+            },
+            {
+              "label": "Banarasi Sarees",
+              "link": "/"
+            },
+            {
+              "label": "Semi Banarasi Sarees",
+              "link": "/"
+            },
+            {
+              "label": "Cotton Sarees",
+              "link": "/"
+            },
+            {
+              "label": "Linen Sarees",
+              "link": "/"
+            },
+            {
+              "label": "Georgette Sarees",
+              "link": "/"
+            },
+            {
+              "label": "Organza Sarees",
+              "link": "/"
+            },
+            {
+              "label": "Chiffon Sarees",
+              "link": "/"
+            },
+            {
+              "label": "Tissue Sarees",
+              "link": "/"
+            },
+            {
+              "label": "Ajrakh Sarees",
+              "link": "/"
+            },
+            {
+              "label": "Daily Wear Sarees",
+              "link": "/"
+            }
+          ]
+        },
+        {
+          "heading": "Salwar Suits",
+          "links": [
+            {
+              "label": "All Salwar Suits",
+              "link": "/"
+            },
+            {
+              "label": "Unstitched Salwar Suits",
+              "link": "/"
+            },
+            {
+              "label": "Ready-to-Wear Salwar Sets",
+              "link": "/"
+            },
+            {
+              "label": "Casual Wear Salwar Sets",
+              "link": "/"
+            },
+            {
+              "label": "Tussar Salwar Suits",
+              "link": "/"
+            },
+            {
+              "label": "Organza Salwar Sets",
+              "link": "/"
+            },
+            {
+              "label": "Georgette Salwar Suits",
+              "link": "/"
+            },
+            {
+              "label": "Cotton Salwar Suits",
+              "link": "/"
+            },
+            {
+              "label": "Semi Silk Salwar Suits",
+              "link": "/"
+            },
+            {
+              "label": "Banarasi Salwar Suits",
+              "link": "/"
+            },
+            {
+              "label": "Ajrakh Salwar Suits",
+              "link": "/"
+            },
+            {
+              "label": "Modal Salwar Suits",
+              "link": "/"
+            },
+            {
+              "label": "Chikankari Salwar Suits",
+              "link": "/"
+            },
+            {
+              "label": "Chanderi Silk Salwar Suits",
+              "link": "/"
+            },
+            {
+              "label": "Tissue Salwar Suits",
+              "link": "/"
+            },
+            {
+              "label": "Party Wear Salwar",
+              "link": "/"
+            }
+          ]
+        },
+        {
+          "heading": "Kurtis & Tops",
+          "links": [
+            {
+              "label": "All Kurtis",
+              "link": "/"
+            },
+            {
+              "label": "Georgette Kurtis",
+              "link": "/"
+            },
+            {
+              "label": "Cotton Kurtis",
+              "link": "/"
+            },
+            {
+              "label": "Semi Silk Kurtis",
+              "link": "/"
+            },
+            {
+              "label": "Printed Kurtis",
+              "link": "/"
+            },
+            {
+              "label": "Chikankari Kurtis",
+              "link": "/"
+            },
+            {
+              "label": "Modal Kurtis",
+              "link": "/"
+            },
+            {
+              "label": "Casual Wear Kurtis",
+              "link": "/"
+            },
+            {
+              "label": "A-Line Tops",
+              "link": "/"
+            }
+          ]
+        },
+        {
+          "heading": "Unstitched Materials",
+          "links": [
+            {
+              "label": "All Unstitched Materials",
+              "link": "/"
+            },
+            {
+              "label": "Cotton Materials",
+              "link": "/"
+            },
+            {
+              "label": "Tussar Materials",
+              "link": "/"
+            },
+            {
+              "label": "Cotton Rayon Materials",
+              "link": "/"
+            },
+            {
+              "label": "Kurtha Materials",
+              "link": "/"
+            }
+          ]
+        },
+        {
+          "heading": "Ready-Made",
+          "links": [
+            {
+              "label": "All Ready-Made",
+              "link": "/"
+            },
+            {
+              "label": "Georgette Ready-Made",
+              "link": "/"
+            },
+            {
+              "label": "Cotton Ready-Made",
+              "link": "/"
+            },
+            {
+              "label": "Semi Silk Ready-Made",
+              "link": "/"
+            },
+            {
+              "label": "Printed Ready-Made",
+              "link": "/"
+            },
+            {
+              "label": "Chikankari Ready-Made",
+              "link": "/"
+            }
+          ]
+        },
+        {
+          "heading": "More",
+          "links": [
+            {
+              "label": "Lehengas",
+              "link": "/"
+            },
+            {
+              "label": "Dupattas",
+              "link": "/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Collections",
+      "link": "/",
+      "columns": []
+    },
+    {
+      "label": "Flora exclusives",
+      "link": "/",
+      "columns": [
+        {
+          "heading": "",
+          "links": [
+            {
+              "label": "Designer sarees",
+              "link": "/"
+            },
+            {
+              "label": "In-house collection",
+              "link": "/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Best sellers",
+      "link": "/",
+      "columns": []
+    }
+  ],
+  "footer": [
+    {
+      "label": "Shop",
+      "link": "/",
+      "columns": [
+        {
+          "heading": "",
+          "links": [
+            {
+              "label": "Dupatta",
+              "link": "/"
+            },
+            {
+              "label": "Kurtis",
+              "link": "/"
+            },
+            {
+              "label": "Lehengas",
+              "link": "/"
+            },
+            {
+              "label": "Saree",
+              "link": "/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Customer service policy",
+      "link": "/",
+      "columns": [
+        {
+          "heading": "",
+          "links": [
+            {
+              "label": "Terms and conditions",
+              "link": "/"
+            },
+            {
+              "label": "Privacy policy",
+              "link": "/"
+            },
+            {
+              "label": "Refund/Cancellation policy",
+              "link": "/"
+            },
+            {
+              "label": "Shipping policy",
+              "link": "/"
+            },
+            {
+              "label": "Contact us",
+              "link": "/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -110,3 +110,35 @@ header .drop .panel{position:static;flex-direction:column;flex-wrap:nowrap;gap:8
 footer{flex-direction:column;gap:24px}
 .admin{padding:12px}
 }
+.admin .tabs{flex-direction:row;flex-wrap:wrap;display:flex;gap:6px;margin:12px 0}
+.tabs a{padding:8px 14px;border:1px solid #ccc;text-transform:capitalize}
+.tabs a[aria-current]{background:#000;color:#fff}
+.admin{--bg:#fff;--fg:#000;--line:#ccc;color-scheme:light;background:var(--bg);color:var(--fg)}
+.admin.dark{--bg:#000;--fg:#fff;--line:#444;color-scheme:dark}
+body:has(.admin.dark){background:#000}
+.admin input,.admin textarea,.admin select,.admin button{background:var(--bg);color:var(--fg);border:1px solid var(--line)}
+.admin button{cursor:pointer}
+.admin button:disabled{opacity:.4;cursor:default}
+.admin article,.admin .tabs a,.admin .preview{border-color:var(--line)}
+.admin small{color:inherit}
+.admin .tabs a[aria-current]{background:var(--fg);color:var(--bg)}
+.admin .preview{background:#fff;color:#222}
+/* Admin layout: sidebar, cards and clearer controls */
+.admin{--card:#fff;--soft:#f5f5f6;--line:#e3e3e6;background:var(--soft);max-width:none;min-height:100vh;margin:0;padding:24px;display:grid;grid-template-columns:200px minmax(0,1fr);column-gap:28px;align-content:start;font-size:14px}
+.admin.dark{--card:#141414;--soft:#000;--line:#2e2e2e}
+.admin>*{grid-column:2}
+.admin h1,.admin h2{font-family:var(--body),sans-serif;text-transform:none;font-weight:600}
+.admin h1{font-size:22px;margin:0}
+.admin h2{font-size:16px;margin:0 0 8px}
+.admin>.tabs{grid-column:1;grid-row:1/span 500;flex-direction:column;align-self:start;position:sticky;top:24px;margin:0;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px}
+.admin .tabs a{border:0;border-radius:8px;padding:10px 14px}
+.admin>form,.admin>article,.admin>details,.admin>.split{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:0 0 14px}
+.admin input,.admin textarea,.admin select{background:var(--card);border-radius:8px;padding:10px;margin-top:4px}
+.admin button{border-radius:8px;padding:9px 16px;font-weight:500}
+.admin button:not([value]):not(:disabled),.admin button[value="save"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.admin summary{font-weight:600}
+.admin details details{border-top:1px solid var(--line);padding:6px 0}
+.admin img{border-radius:8px}
+.admin .preview img{border-radius:0}
+.admin :focus-visible{outline:2px solid var(--fg);outline-offset:2px}
+@media(max-width:800px){.admin{grid-template-columns:minmax(0,1fr);padding:12px}.admin>*{grid-column:1}.admin>.tabs{grid-row:auto;flex-direction:row;position:static;margin-bottom:12px}}

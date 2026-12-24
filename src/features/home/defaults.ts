@@ -3,10 +3,10 @@ import { parseMenu } from './menu';
 
 const items = (prefix: string, rows: string[]): Item[] => rows.map((row, i) => {
   const [name = '', text = '', badge = ''] = row.split('|');
-  return { id: `${prefix}-${i}`, name, text, badge, link: '/', image: '', images: [], colors: '', sizes: '', stock: '', details: '', shipping: '' };
+  return { id: `${prefix}-${i}`, name, text, badge, link: '/', image: '', images: [], colors: '', sizes: '', stock: '', details: '', shipping: '', createdAt: 0 };
 });
 const s = (id: string, type: Section['type'], title: string, rows: string[] = [], text = '', button = ''): Section =>
-  ({ id, type, title, text, button, link: '/', image: '', items: items(id, rows) });
+  ({ id, type, title, text, button, link: '/', image: '', items: items(id, rows), source: '', picks: [], hidden: false, limit: 0 });
 
 export const defaults: Site = {
   logo: '',

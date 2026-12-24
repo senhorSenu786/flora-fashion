@@ -1,6 +1,6 @@
 import { slug as toSlug } from '@/features/home/menu';
 import { getSite } from '@/features/home/store';
-import { Footer, Header } from '@/features/home/view';
+import { Footer, Header, resolve } from '@/features/home/view';
 
 export const dynamic = 'force-dynamic';
 
@@ -16,7 +16,7 @@ export default async function Collection({ params, searchParams }: {
   const found = collections.find(c => c.id === slug)
     ?? sections.find(s => s.type === 'products' && toSlug(s.title) === slug);
   const title = found?.title ?? slug.replace(/-/g, ' ');
-  const items = (found?.items ?? []).filter(x => x.name.toLowerCase().includes(q.toLowerCase()));
+  const items = (!found ? [] : collections.includes(found) ? found.items : resolve(found, collections).items).filter(x => x.name.toLowerCase().includes(q.toLowerCase()));
   if (sort === 'low') items.sort((a, b) => price(a.text) - price(b.text));
   if (sort === 'high') items.sort((a, b) => price(b.text) - price(a.text));
   if (sort === 'name') items.sort((a, b) => a.name.localeCompare(b.name));

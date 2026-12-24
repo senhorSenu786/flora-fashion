@@ -3,6 +3,7 @@ import { mkdir, readFile, unlink, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import sharp from 'sharp';
 import { siteSchema, type Site } from './schema';
+import { migrate } from './migrate';
 import { defaults } from './defaults';
 
 // Temporary file storage, to be replaced by Supabase later.
@@ -11,9 +12,9 @@ const uploads = path.join(process.cwd(), 'public', 'uploads');
 
 export async function getSite(): Promise<Site> {
   try {
-    return siteSchema.parse(JSON.parse(await readFile(file, 'utf8')));
+    return migrate(siteSchema.parse(JSON.parse(await readFile(file, 'utf8'))));
   } catch (error) {
-    if ((error as NodeJS.ErrnoException).code === 'ENOENT') return structuredClone(defaults);
+    if ((error as NodeJS.ErrnoException).code === 'ENOENT') return migrate(structuredClone(defaults));
     throw error;
   }
 }
