@@ -48,12 +48,6 @@ export async function saveLogo(f: FormData) {
   const site = await load();
   const old = site.logo;
   site.logo = await nextImage(f, old);
-  if (f.has('source')) {
-    s.source = get(f, 'source');
-    s.picks = f.getAll('pick').map(String);
-  }
-  if (f.has('limit')) s.limit = Math.max(0, Math.floor(Number(get(f, 'limit'))) || 0);
-  if (f.has('visibility')) s.hidden = f.has('hidden');
   await commit(site, [old]);
 }
 export async function addCollection(f: FormData) {
@@ -71,6 +65,12 @@ export async function saveSection(f: FormData) {
   const old = s.image;
   s.image = await nextImage(f, old);
   Object.assign(s, { title: get(f, 'title'), text: get(f, 'text'), button: get(f, 'button'), link: safeLink(get(f, 'link')) });
+  if (f.has('source')) {
+    s.source = get(f, 'source');
+    s.picks = f.getAll('pick').map(String);
+  }
+  if (f.has('limit')) s.limit = Math.max(0, Math.floor(Number(get(f, 'limit'))) || 0);
+  if (f.has('visibility')) s.hidden = f.has('hidden');
   await commit(site, [old]);
 }
 export async function move(f: FormData) {
@@ -94,7 +94,7 @@ export async function removeSection(f: FormData) {
 }
 export async function addItem(f: FormData) {
   const site = await load();
-  find(site, f)?.items.push({ id: crypto.randomUUID(), name: 'New item', text: '', badge: '', link: '/', image: '', images: [], colors: '', sizes: '', stock: '', details: '', shipping: '', createdAt: 0 });
+  find(site, f)?.items.push({ id: crypto.randomUUID(), name: 'New item', text: '', badge: '', link: '/', image: '', images: [], colors: '', sizes: '', stock: '', details: '', shipping: '', specs: '', createdAt: 0 });
   await commit(site);
 }
 export async function saveItem(f: FormData) {
@@ -152,7 +152,7 @@ export async function addProduct(f: FormData) {
   const category = site.collections.find(c => c.id === get(f, 'category'));
   if (!category || !get(f, 'name')) return;
   const item: Item = { id: crypto.randomUUID(), name: '', text: '', badge: '', link: '/', image: '',
-    images: [], colors: '', sizes: '', stock: '', details: '', shipping: '', createdAt: Date.now() };
+    images: [], colors: '', sizes: '', stock: '', details: '', shipping: '', specs: '', createdAt: Date.now() };
   category.items.push(item);
   await applyItem(site, item, f);
 }
@@ -184,6 +184,6 @@ async function applyItem(site: Site, item: Item, f: FormData) {
   }
   const galleryUrl = get(f, 'galleryUrl');
   if (galleryUrl) item.images.push(httpsLink(galleryUrl));
-  for (const k of ['colors', 'sizes', 'stock', 'details', 'shipping'] as const) if (f.has(k)) item[k] = get(f, k);
+  for (const k of ['colors', 'sizes', 'stock', 'details', 'shipping', 'specs'] as const) if (f.has(k)) item[k] = get(f, k);
   await commit(site, [old, ...removed]);
 }

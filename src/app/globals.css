@@ -142,3 +142,35 @@ body:has(.admin.dark){background:#000}
 .admin .preview img{border-radius:0}
 .admin :focus-visible{outline:2px solid var(--fg);outline-offset:2px}
 @media(max-width:800px){.admin{grid-template-columns:minmax(0,1fr);padding:12px}.admin>*{grid-column:1}.admin>.tabs{grid-row:auto;flex-direction:row;position:static;margin-bottom:12px}}
+.drawer,.slider,.buybar{display:none}
+.specs div{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:12px 0}
+.specs dt{color:#666}.specs dd{margin:0}
+@media(max-width:1000px){
+header:has(.burger input:checked) nav,header nav{display:none}
+header:has(#menu-open:checked) .drawer{display:block;position:fixed;inset:0;z-index:30;overflow-y:auto;background:#fcf9f6;text-align:left}
+.close{display:block;text-align:right;padding:18px 22px;font-size:24px;background:#fff;cursor:pointer}
+.account{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:0 20px 18px;background:#fff}
+.account button{border:0;border-radius:14px;padding:16px;background:#f6ebe2;color:#4a3123;font-weight:700}
+.mtabs{display:flex;flex-wrap:wrap;column-gap:28px;padding:0 20px}
+.mtab{display:contents}
+.mtab input{position:absolute;opacity:0}
+.mtab label{order:1;padding:16px 0 10px;text-transform:uppercase;font-weight:700;border-bottom:3px solid transparent;cursor:pointer}
+.mtab input:checked+label{border-color:#4a3123}
+.mtab input:focus-visible+label{outline:2px solid #000}
+.mpanel{order:2;display:none;width:100%}
+.mtab input:checked+label+.mpanel{display:block}
+.row-link{display:flex;justify-content:space-between;align-items:center;padding:20px 0;border-bottom:1px solid #f1e7dc;cursor:pointer;list-style:none}
+.drawer>.row-link{padding:20px}
+}
+.preview .drawer{display:none!important}
+@media(max-width:800px){
+.product .thumbs,.product .main-photo{display:none}
+.product{padding:0 0 16px}
+.product>div:last-child{padding:0 16px}
+.slider{display:flex;gap:2px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;min-width:0}
+.slider>*{flex:0 0 86%;scroll-snap-align:end;aspect-ratio:3/4;object-fit:cover}
+.slider>:only-child{flex-basis:100%}
+.buybar{display:flex;position:sticky;bottom:0;z-index:10;gap:16px;justify-content:space-between;align-items:center;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid #eee}
+.buybar strong{display:block;font-size:22px}.buybar small{color:#777}
+.buybar button{flex:0 0 58%;padding:16px;border:0;border-radius:12px;background:#222;color:#fff;font-weight:700}
+}

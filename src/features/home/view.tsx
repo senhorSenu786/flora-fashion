@@ -1,4 +1,4 @@
-import { hrefFor } from './menu';
+import { hrefFor, slug } from './menu';
 import type { Menu, Section } from './schema';
 
 const bg = (image: string) => (image ? { backgroundImage: `url(${JSON.stringify(image)})` } : undefined);
@@ -59,7 +59,7 @@ export const Footer = ({ menu, logo }: { menu: Menu; logo: string }) => (
 );
 export const Header = ({ menu, logo }: { menu: Menu; logo: string }) => (
   <><p className="notice">Worldwide Shipping Available</p>
-    <header><a href="/"><Logo src={logo} /></a><label className="burger"><input type="checkbox" />☰ Menu</label><Nav menu={menu} /></header></>
+    <header><a href="/"><Logo src={logo} /></a><label className="burger"><input id="menu-open" type="checkbox" />☰ Menu</label><Drawer menu={menu} /><Nav menu={menu} /></header></>
 );
 // Product sections only choose which products to show; the products live in categories.
 export function resolve(s: Section, categories: Section[]): Section {
@@ -70,4 +70,31 @@ export function resolve(s: Section, categories: Section[]): Section {
     : !s.source || s.source === 'picked' ? s.picks.flatMap(id => all.find(x => x.id === id) ?? [])
     : categories.find(c => c.id === s.source)?.items ?? [];
   return { ...s, items };
+}
+
+// Full-screen phone menu: tabs for menus with dropdowns, plain rows for the rest.
+function Drawer({ menu }: { menu: Menu }) {
+  const tabbed = menu.filter(m => m.columns.length);
+  const row = (label: string, link: string, key: string) =>
+    <a key={key} className="row-link" href={hrefFor(link, label)}>{label}<span aria-hidden="true">›</span></a>;
+  return (
+    <div className="drawer">
+      <label htmlFor="menu-open" className="close">✕</label>
+      <div className="account"><button disabled>Register</button><button disabled>Login</button></div>
+      <div className="mtabs">{tabbed.map((m, i) => (
+        <div key={i} className="mtab">
+          <input type="radio" name="mtab" id={`mt-${i}`} defaultChecked={i === 0} />
+          <label htmlFor={`mt-${i}`}>{m.label}</label>
+          <div className="mpanel">
+            {row(`All ${m.label}`, m.link === '/' ? `/collections/${slug(m.label)}` : m.link, 'all')}
+            {m.columns.map((c, j) => c.heading
+              ? <details key={j}><summary className="row-link">{c.heading}<span aria-hidden="true">›</span></summary>
+                  {c.links.map((l, k) => row(l.label, l.link, `${k}`))}</details>
+              : c.links.map((l, k) => row(l.label, l.link, `${j}-${k}`)))}
+          </div>
+        </div>
+      ))}</div>
+      {menu.filter(m => !m.columns.length).map((m, i) => row(m.label, m.link, `${i}`))}
+    </div>
+  );
 }

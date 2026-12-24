@@ -4,6 +4,7 @@ import { getSite } from '@/features/home/store';
 import { types, type Item, type Section } from '@/features/home/schema';
 import { Block, Footer, Header, resolve } from '@/features/home/view';
 import { MenuEditor } from './menu-editor';
+import { specTemplate } from '@/features/home/specs';
 import * as act from './actions';
 
 export const dynamic = 'force-dynamic';
@@ -41,6 +42,7 @@ function ItemForm({ parent, type, x, categories }: { parent: string; type: Secti
                         <Field label="Stock quantity" name="stock" value={x.stock} />
                         <label>Description<textarea name="details" defaultValue={x.details} /></label>
                         {x.images.map((src, n) => <label key={src}><img src={src} alt="" width={80} /><input type="checkbox" name={`drop${n}`} /> Delete photo</label>)}
+                        <label>Description and care (type after each colon)<textarea name="specs" rows={12} defaultValue={x.specs || specTemplate} /></label>
                         <label>Shipping and return<textarea name="shipping" defaultValue={x.shipping} /></label>
                         <label>Product page photos (select several). Best size: 1200 × 1600 px, up to 10 MB each<input type="file" multiple name="gallery" accept="image/jpeg,image/png,image/webp" /></label>
                         <label>Or add a photo link<input type="url" name="galleryUrl" placeholder="https://..." /></label>
@@ -107,7 +109,7 @@ export default async function Admin({ searchParams }: { searchParams: Promise<{ 
         <details><summary>+ Add product</summary>
           {collections.length
             ? <ItemForm parent="" type="products" categories={collections} x={{ id: '', name: '', text: '', badge: '', link: '/', image: '',
-                images: [], colors: '', sizes: '', stock: '', details: '', shipping: '', createdAt: 0 }} />
+                images: [], colors: '', sizes: '', stock: '', details: '', shipping: '', specs: '', createdAt: 0 }} />
             : <p>Add a category first.</p>}
         </details>
         <nav className="tabs"><a href="?tab=products" aria-current={!cat ? 'page' : undefined}>All</a>
