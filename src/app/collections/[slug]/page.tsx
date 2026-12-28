@@ -1,4 +1,5 @@
 import { slug as toSlug } from '@/features/home/menu';
+import { Filters } from './filters';
 import { getSite } from '@/features/home/store';
 import { Footer, Header, resolve } from '@/features/home/view';
 
@@ -23,21 +24,30 @@ export default async function Collection({ params, searchParams }: {
   const size = [12, 24, 48].includes(Number(show)) ? Number(show) : 12;
   const pages = Math.max(1, Math.ceil(items.length / size));
   const at = Math.min(Math.max(1, Math.floor(Number(page)) || 1), pages);
+  const sorts: Record<string, string> = { low: 'Price, low to high', high: 'Price, high to low', name: 'Name' };
+  const chips = [
+    ...(q ? [{ key: 'q', text: `Search: ${q}` }] : []),
+    ...(sorts[sort] ? [{ key: 'sort', text: sorts[sort] }] : []),
+    ...(size !== 12 ? [{ key: 'show', text: `Show ${size}` }] : []),
+  ];
+  const without = (key: string) => {
+    const next = new URLSearchParams({ q, sort, show: String(size) });
+    next.delete(key);
+    return `?${next}`;
+  };
   return (<>
     <Header menu={header} logo={logo} />
     <main>
       <div className="collection-banner" style={found?.image ? { backgroundImage: `url(${JSON.stringify(found.image)})` } : undefined}>
         <p><a href="/">Home</a> /</p><h1>{title}</h1>
       </div>
-      <form className="filters" key={`${q}|${sort}|${size}`}>
-        <input name="q" defaultValue={q} placeholder="Search products" aria-label="Search products" />
-        <label>Show <select name="show" defaultValue={size}><option>12</option><option>24</option><option>48</option></select></label>
-        <select name="sort" defaultValue={sort} aria-label="Sort by">
-          <option value="">Featured</option><option value="low">Price, low to high</option>
-          <option value="high">Price, high to low</option><option value="name">Name</option>
-        </select>
-        <button>Apply</button>
-      </form>
+      <Filters q={q} sort={sort} size={size} />
+      {chips.length > 0 && (
+        <div className="chips">
+          {chips.map(c => <a key={c.key} className="chip" href={without(c.key)} aria-label={`Remove ${c.text}`}>{c.text}<span aria-hidden="true">✕</span></a>)}
+          <a className="clear" href="?">Clear All</a>
+        </div>
+      )}
       <section className="grid">
         <p>{items.length} products</p>
         <ul>{items.slice((at - 1) * size, at * size).map(x => (

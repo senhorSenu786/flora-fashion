@@ -1,6 +1,6 @@
 import { notFound } from 'next/navigation';
 import { cookies } from 'next/headers';
-import { getSite } from '@/features/home/store';
+import { getOrders, getSite } from '@/features/home/store';
 import { types, type Item, type Section } from '@/features/home/schema';
 import { Block, Footer, Header, resolve } from '@/features/home/view';
 import { MenuEditor } from './menu-editor';
@@ -26,7 +26,7 @@ function Image({ src, size }: { src: string; size: string }) {
 const Field = ({ label, name, value }: { label: string; name: string; value: string }) =>
   <label>{label}<input name={name} defaultValue={value} /></label>;
 
-const tabs = ['home', 'products', 'categories', 'menus', 'settings'] as const;
+const tabs = ['home', 'products', 'categories', 'menus', 'pages', 'orders', 'settings'] as const;
 function ItemForm({ parent, type, x, categories }: { parent: string; type: Section['type']; x: Item; categories?: Section[] }) {
   return (
                     <form action={categories ? act.addProduct : act.saveItem}><input type="hidden" name="id" value={parent} /><input type="hidden" name="item" value={x.id} />
@@ -43,7 +43,7 @@ function ItemForm({ parent, type, x, categories }: { parent: string; type: Secti
                         <Field label="Stock quantity" name="stock" value={x.stock} />
                         <label>Description<textarea name="details" defaultValue={x.details} /></label>
                         <div className="gallery">{x.images.map(src => <span key={src}><img src={src} alt="" />
-                          <button formAction={act.removePhoto} name="photo" value={src} aria-label="Delete this photo">✕</button></span>)}</div>
+                          <button formAction={act.removePhoto.bind(null, src)} aria-label="Delete this photo">✕</button></span>)}</div>
                         <label>Description and care (type after each colon)<textarea name="specs" rows={12} defaultValue={x.specs || specTemplate} /></label>
                         <label>Shipping and return<textarea name="shipping" defaultValue={x.shipping} /></label>
                         <label>Product page photos (select several). Best size: 1200 × 1600 px, up to 10 MB each<input type="file" multiple name="gallery" accept="image/jpeg,image/png,image/webp" /></label>
@@ -115,10 +115,11 @@ const Thumb = ({ src }: { src: string }) => <span className="thumb" style={src ?
 
 export default async function Admin({ searchParams }: { searchParams: Promise<{ error?: string; tab?: string; cat?: string }> }) {
   if (process.env.NODE_ENV === 'production') notFound();
-  const { logo, sections, collections, header, footer } = await getSite();
+  const { pages, logo, sections, collections, header, footer } = await getSite();
   const { error, tab: asked, cat } = await searchParams;
   const tab = tabs.find(t => t === asked) ?? 'home';
   const dark = (await cookies()).get('admin-theme')?.value === 'dark';
+  const orders = tab === 'orders' ? await getOrders() : [];
   const products = collections.filter(c => !cat || c.id === cat).flatMap(c => c.items.map(x => ({ c, x })))
     .sort((a, b) => b.x.createdAt - a.x.createdAt);
   return (
@@ -200,6 +201,20 @@ export default async function Admin({ searchParams }: { searchParams: Promise<{ 
             <div className="preview open">{name === 'header' ? <Header menu={menu} logo={logo} /> : <Footer menu={menu} logo={logo} />}</div>
           </section>
         ))}
+
+        {tab === 'pages' && pages.map(p => (
+          <form key={p.slug} action={act.savePage} className="panel-card"><input type="hidden" name="slug" value={p.slug} />
+            <label>Title<input name="title" defaultValue={p.title} required /></label>
+            <label>Text<textarea name="body" rows={8} defaultValue={p.body} /></label>
+            <button>Save {p.title}</button>
+          </form>
+        ))}
+        {tab === 'orders' && (orders.length ? orders.map(o => (
+          <article key={o.id} className="panel-card"><h2>#{o.id} · {o.name} · {o.date.slice(0, 10)}</h2>
+            <p>{o.phone} · {o.email}<br />{o.address}, {o.city}, {o.country}<br />{o.payment}</p>
+            {o.lines.map((l: any, i: number) => <p key={i}>{l.qty} × {l.name} {l.size} {l.color} · {l.price}</p>)}
+          </article>
+        )) : <p>No orders yet.</p>)}
 
         {tab === 'settings' && (<>
           <form action={act.saveLogo} className="panel-card"><Image src={logo} size="600 × 240 px, transparent PNG" /><button>Save logo</button></form>

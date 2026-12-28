@@ -9,6 +9,8 @@ const s = (id: string, type: Section['type'], title: string, rows: string[] = []
   ({ id, type, title, text, button, link: '/', image: '', items: items(id, rows), source: '', picks: [], hidden: false, limit: 0 });
 
 export const defaults: Site = {
+  pages: ['Terms and conditions', 'Privacy policy', 'Refund/Cancellation policy', 'Shipping policy', 'Contact us']
+    .map(title => ({ slug: title.toLowerCase().replace(/[^a-z0-9]+/g, '-'), title, body: 'Add your text in admin.' })),
   logo: '',
   sections: [
     s('hero', 'hero', 'Dressed in tradition. Styled for today.', [], 'From everyday elegance to special occasion styles, find your Flora favourite.', 'Shop now'),

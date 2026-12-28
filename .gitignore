@@ -4,3 +4,6 @@ next-env.d.ts
 .env*.local
 
 out
+
+# customer details: never commit
+data/orders.json

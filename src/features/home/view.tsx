@@ -1,3 +1,4 @@
+import { CartIcon } from '../cart/cart';
 import { hrefFor, slug } from './menu';
 import type { Menu, Section } from './schema';
 
@@ -59,7 +60,7 @@ export const Footer = ({ menu, logo }: { menu: Menu; logo: string }) => (
 );
 export const Header = ({ menu, logo }: { menu: Menu; logo: string }) => (
   <><p className="notice">Worldwide Shipping Available</p>
-    <header><a href="/"><Logo src={logo} /></a><label className="burger"><input id="menu-open" type="checkbox" />☰ Menu</label><Drawer menu={menu} /><Nav menu={menu} /></header></>
+    <header><a href="/"><Logo src={logo} /></a><CartIcon /><label className="burger"><input id="menu-open" type="checkbox" />☰ Menu</label><Drawer menu={menu} /><Nav menu={menu} /></header></>
 );
 // Product sections only choose which products to show; the products live in categories.
 export function resolve(s: Section, categories: Section[]): Section {
@@ -72,29 +73,21 @@ export function resolve(s: Section, categories: Section[]): Section {
   return { ...s, items };
 }
 
-// Full-screen phone menu: tabs for menus with dropdowns, plain rows for the rest.
+// Full-screen phone menu: items with sub-levels open in place; only final links change page.
 function Drawer({ menu }: { menu: Menu }) {
-  const tabbed = menu.filter(m => m.columns.length);
-  const row = (label: string, link: string, key: string) =>
-    <a key={key} className="row-link" href={hrefFor(link, label)}>{label}<span aria-hidden="true">›</span></a>;
+  const row = (label: string, link: string, key: string) => <a key={key} className="row-link" href={hrefFor(link, label)}>{label}</a>;
+  const parent = (label: string) => <summary className="row-link">{label}<i className="chev" aria-hidden="true" /></summary>;
   return (
     <div className="drawer">
       <label htmlFor="menu-open" className="close">✕</label>
-      <div className="account"><button disabled>Register</button><button disabled>Login</button></div>
-      <div className="mtabs">{tabbed.map((m, i) => (
-        <div key={i} className="mtab">
-          <input type="radio" name="mtab" id={`mt-${i}`} defaultChecked={i === 0} />
-          <label htmlFor={`mt-${i}`}>{m.label}</label>
-          <div className="mpanel">
-            {row(`All ${m.label}`, m.link === '/' ? `/collections/${slug(m.label)}` : m.link, 'all')}
-            {m.columns.map((c, j) => c.heading
-              ? <details key={j}><summary className="row-link">{c.heading}<span aria-hidden="true">›</span></summary>
-                  {c.links.map((l, k) => row(l.label, l.link, `${k}`))}</details>
-              : c.links.map((l, k) => row(l.label, l.link, `${j}-${k}`)))}
-          </div>
-        </div>
-      ))}</div>
-      {menu.filter(m => !m.columns.length).map((m, i) => row(m.label, m.link, `${i}`))}
+      {menu.map((m, i) => m.columns.length === 0 ? row(m.label, m.link, `${i}`) : (
+        <details key={i}>
+          {parent(m.label)}
+          {m.columns.map((c, j) => c.heading
+            ? <details key={j}>{parent(c.heading)}{c.links.map((l, k) => row(l.label, l.link, `${k}`))}</details>
+            : c.links.map((l, k) => row(l.label, l.link, `${j}-${k}`)))}
+        </details>
+      ))}
     </div>
   );
 }

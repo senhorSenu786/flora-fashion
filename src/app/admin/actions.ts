@@ -188,10 +188,9 @@ async function applyItem(site: Site, item: Item, f: FormData) {
   for (const k of ['colors', 'sizes', 'stock', 'details', 'shipping', 'specs'] as const) if (f.has(k)) item[k] = get(f, k);
   await commit(site, [old, ...removed]);
 }
-export async function removePhoto(f: FormData) {
+export async function removePhoto(photo: string, f: FormData) {
   const site = await load();
   const item = find(site, f)?.items.find(x => x.id === get(f, 'item'));
-  const photo = get(f, 'photo');
   if (!item) return;
   item.images = item.images.filter(x => x !== photo);
   // Remember rejected demo photos so the script does not download them again.
@@ -202,5 +201,12 @@ export async function removePhoto(f: FormData) {
 export async function reorder(ids: string[]) {
   const site = await load();
   site.sections.sort((a, b) => ids.indexOf(a.id) - ids.indexOf(b.id));
+  await commit(site);
+}
+export async function savePage(f: FormData) {
+  const site = await load();
+  const page = site.pages.find(p => p.slug === get(f, 'slug'));
+  if (!page || !get(f, 'title')) return;
+  Object.assign(page, { title: get(f, 'title'), body: get(f, 'body') });
   await commit(site);
 }

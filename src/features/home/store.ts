@@ -47,3 +47,12 @@ export async function removeUnused(images: string[], site: Site) {
     if (image.startsWith('/uploads/') && !used.includes(image))
       await unlink(path.join(uploads, path.basename(image))).catch(() => {});
 }
+export async function getOrders(): Promise<any[]> {
+  try { return JSON.parse(await readFile(path.join(process.cwd(), 'data', 'orders.json'), 'utf8')); }
+  catch (error) { if ((error as NodeJS.ErrnoException).code === 'ENOENT') return []; throw error; }
+}
+export async function saveOrder(order: object) {
+  const orders = await getOrders();
+  await mkdir(path.join(process.cwd(), 'data'), { recursive: true });
+  await writeFile(path.join(process.cwd(), 'data', 'orders.json'), JSON.stringify([order, ...orders], null, 2));
+}
