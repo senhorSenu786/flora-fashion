@@ -212,7 +212,7 @@ header:has(#menu-open:checked) .drawer{display:block;position:fixed;inset:0;z-in
 .drawer .row-link{padding:22px 20px;font-size:16px;text-transform:none;letter-spacing:0;border-bottom:1px solid #f1e7dc}
 .drawer .row-link span{font-size:22px}
 }
-@media(max-width:800px){.product>div>button{display:none!important}}
+@media(max-width:800px){.product>div:last-child>button{display:none!important}}
 /* Modern admin controls */
 .admin button{border-radius:999px;transition:transform .1s,box-shadow .15s}
 .admin button:not(:disabled):hover{box-shadow:0 2px 10px #0002}
@@ -292,7 +292,6 @@ header:has(#menu-open:checked) .drawer{display:block;position:fixed;inset:0;z-in
 .product .dots button[aria-current="true"]{width:22px;background:#222}
 @media(max-width:800px){
 .product{grid-template-columns:minmax(0,1fr)}
-.product .arrow{display:none}
 }
 @media(max-width:1000px){
 .drawer summary.row-link::-webkit-details-marker{display:none}
@@ -328,3 +327,6 @@ header .drawer details details .row-link:not(summary){padding-left:44px}}
 .share{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;padding:20px 0}
 .product .share button{display:inline-block;width:auto;padding:10px 18px;border:1px solid #ddd;border-radius:30px;background:#fff;text-transform:none}
 .share p{width:100%;text-align:center;margin:0}
+@media(hover:none){.product .arrow{display:none}}
+.phone{display:flex;gap:8px}
+.shop-box .phone select{margin-top:6px;border:1px solid #ddd;border-radius:12px;padding:0 10px;font:inherit}
