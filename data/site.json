@@ -1,4 +1,31 @@
 {
+  "pages": [
+    {
+      "slug": "terms-and-conditions",
+      "title": "Terms and conditions",
+      "body": "Add your text in admin."
+    },
+    {
+      "slug": "privacy-policy",
+      "title": "Privacy policy",
+      "body": "Add your text in admin."
+    },
+    {
+      "slug": "refund-cancellation-policy",
+      "title": "Refund/Cancellation policy",
+      "body": "Add your text in admin."
+    },
+    {
+      "slug": "shipping-policy",
+      "title": "Shipping policy",
+      "body": "Add your text in admin."
+    },
+    {
+      "slug": "contact-us",
+      "title": "Contact us",
+      "body": "Add your text in admin."
+    }
+  ],
   "logo": "/uploads/fa2979a4-de79-4576-9b3e-184e018b9493.webp",
   "sections": [
     {
@@ -8,7 +35,7 @@
       "text": "From everyday elegance to special occasion styles, find your Flora favourite.",
       "button": "Shop now",
       "link": "/",
-      "image": "/uploads/pixabay-1505407.webp",
+      "image": "/uploads/2bffe8b5-e6c1-44c9-9ab2-71a3c67f540d.webp",
       "items": [],
       "source": "",
       "picks": [],
@@ -49,7 +76,7 @@
           "text": "",
           "badge": "",
           "link": "/",
-          "image": "/uploads/pixabay-8298204.webp",
+          "image": "/uploads/3407bbef-4764-462f-8909-435b18793643.webp",
           "images": [],
           "colors": "",
           "sizes": "",
@@ -65,7 +92,7 @@
           "text": "",
           "badge": "",
           "link": "/",
-          "image": "/uploads/pixabay-1505415.webp",
+          "image": "/uploads/64ab9a0c-7a4d-4751-a7c9-9cb5c69047ae.webp",
           "images": [],
           "colors": "",
           "sizes": "",
@@ -81,7 +108,7 @@
           "text": "",
           "badge": "",
           "link": "/",
-          "image": "/uploads/pixabay-6916475.webp",
+          "image": "/uploads/755026ea-5348-4cbd-ba4a-2943dcc57984.webp",
           "images": [],
           "colors": "",
           "sizes": "",
@@ -97,7 +124,7 @@
           "text": "",
           "badge": "",
           "link": "/",
-          "image": "/uploads/pixabay-1505415.webp",
+          "image": "/uploads/1e176c0e-7773-4446-9461-fb7df19590ab.webp",
           "images": [],
           "colors": "",
           "sizes": "",
@@ -139,7 +166,7 @@
       "text": "Up to 50% off on sarees, lehengas & ethnic styles",
       "button": "Shop the sale",
       "link": "/",
-      "image": "/uploads/pixabay-5450103.webp",
+      "image": "/uploads/badb5d33-8c4a-4557-b373-dd0938d4ace8.webp",
       "items": [],
       "source": "",
       "picks": [],
@@ -470,7 +497,7 @@
       "text": "",
       "button": "",
       "link": "/",
-      "image": "/uploads/pixabay-1505407.webp",
+      "image": "/uploads/39448328-c8e4-4c74-8071-f5f8d8683d81.webp",
       "items": [
         {
           "id": "new-0",
@@ -500,18 +527,13 @@
           "badge": "",
           "link": "/",
           "image": "/uploads/pixabay-7405415.webp",
-          "images": [
-            "/uploads/pixabay-787690.webp",
-            "/uploads/pixabay-7729639.webp",
-            "/uploads/pixabay-6916475.webp",
-            "/uploads/pixabay-7600007.webp"
-          ],
+          "images": [],
           "colors": "Red,Green",
           "sizes": "S,M,L",
           "stock": "5",
           "details": "",
           "shipping": "",
-          "specs": "",
+          "specs": "Material: \r\nMaterial Composition: \r\nLength: \r\nSleeve Length: \r\nNeckline: \r\nDesign: \r\nOccasion: \r\nFit: \r\nStyle: \r\nModel Stats: \r\nModel Wears: \r\nCare Instructions:",
           "createdAt": 0
         },
         {
@@ -520,19 +542,14 @@
           "text": "",
           "badge": "",
           "link": "/",
-          "image": "/uploads/pixabay-787690.webp",
-          "images": [
-            "/uploads/pixabay-4736670.webp",
-            "/uploads/pixabay-10197917.webp",
-            "/uploads/pixabay-4762352.webp",
-            "/uploads/pixabay-7623949.webp"
-          ],
+          "image": "/uploads/68a6af47-149f-4ed7-83bc-d1063cebab76.webp",
+          "images": [],
           "colors": "",
           "sizes": "",
           "stock": "",
           "details": "",
           "shipping": "",
-          "specs": "",
+          "specs": "Material: \r\nMaterial Composition: \r\nLength: \r\nSleeve Length: \r\nNeckline: \r\nDesign: \r\nOccasion: \r\nFit: \r\nStyle: \r\nModel Stats: \r\nModel Wears: \r\nCare Instructions:",
           "createdAt": 0
         },
         {
@@ -542,18 +559,13 @@
           "badge": "",
           "link": "/",
           "image": "/uploads/pixabay-9417377.webp",
-          "images": [
-            "/uploads/pixabay-7600007.webp",
-            "/uploads/pixabay-2650276.webp",
-            "/uploads/pixabay-2354803.webp",
-            "/uploads/pixabay-7074334.webp"
-          ],
+          "images": [],
           "colors": "",
           "sizes": "",
           "stock": "",
           "details": "",
           "shipping": "",
-          "specs": "",
+          "specs": "Material: \r\nMaterial Composition: \r\nLength: \r\nSleeve Length: \r\nNeckline: \r\nDesign: \r\nOccasion: \r\nFit: \r\nStyle: \r\nModel Stats: \r\nModel Wears: \r\nCare Instructions:",
           "createdAt": 0
         },
         {
@@ -563,18 +575,13 @@
           "badge": "",
           "link": "/",
           "image": "/uploads/pixabay-2650276.webp",
-          "images": [
-            "/uploads/pixabay-5576796.webp",
-            "/uploads/pixabay-8325810.webp",
-            "/uploads/pixabay-7987746.webp",
-            "/uploads/pixabay-4419738.webp"
-          ],
+          "images": [],
           "colors": "",
           "sizes": "",
           "stock": "",
           "details": "",
           "shipping": "",
-          "specs": "",
+          "specs": "Material: \r\nMaterial Composition: \r\nLength: \r\nSleeve Length: \r\nNeckline: \r\nDesign: \r\nOccasion: \r\nFit: \r\nStyle: \r\nModel Stats: \r\nModel Wears: \r\nCare Instructions:",
           "createdAt": 0
         },
         {
@@ -604,19 +611,14 @@
           "text": "",
           "badge": "",
           "link": "/",
-          "image": "/uploads/pixabay-2354803.webp",
-          "images": [
-            "/uploads/pixabay-2641428.webp",
-            "/uploads/pixabay-4419744.webp",
-            "/uploads/pixabay-852452.webp",
-            "/uploads/pixabay-8065649.webp"
-          ],
+          "image": "/uploads/1b0a019a-1448-423c-ab33-201025f92ba1.webp",
+          "images": [],
           "colors": "",
           "sizes": "",
           "stock": "",
           "details": "",
           "shipping": "",
-          "specs": "",
+          "specs": "Material: \r\nMaterial Composition: \r\nLength: \r\nSleeve Length: \r\nNeckline: \r\nDesign: \r\nOccasion: \r\nFit: \r\nStyle: \r\nModel Stats: \r\nModel Wears: \r\nCare Instructions:",
           "createdAt": 0
         }
       ],
@@ -632,7 +634,7 @@
       "text": "",
       "button": "",
       "link": "/",
-      "image": "/uploads/pixabay-8060193.webp",
+      "image": "/uploads/ac27d73f-b215-4471-a617-fa9891b72d0a.webp",
       "items": [
         {
           "id": "unstitched-0",
@@ -640,7 +642,7 @@
           "text": "",
           "badge": "Sold Out",
           "link": "/",
-          "image": "/uploads/pixabay-10280888.webp",
+          "image": "/uploads/9fad42d3-1a63-461e-a7b6-a03cb67e05ec.webp",
           "images": [
             "/uploads/pixabay-8298204.webp",
             "/uploads/pixabay-9589653.webp",
@@ -652,7 +654,7 @@
           "stock": "10",
           "details": "",
           "shipping": "",
-          "specs": "",
+          "specs": "Material: \r\nMaterial Composition: \r\nLength: \r\nSleeve Length: \r\nNeckline: \r\nDesign: \r\nOccasion: \r\nFit: \r\nStyle: \r\nModel Stats: \r\nModel Wears: \r\nCare Instructions:",
           "createdAt": 0
         }
       ],
@@ -668,7 +670,7 @@
       "text": "",
       "button": "",
       "link": "/",
-      "image": "/uploads/pixabay-1505407.webp",
+      "image": "/uploads/46c58c6b-938d-422e-af1a-f2cb8960732f.webp",
       "items": [],
       "source": "",
       "picks": [],
@@ -682,7 +684,7 @@
       "text": "",
       "button": "",
       "link": "/",
-      "image": "/uploads/pixabay-599611.webp",
+      "image": "/uploads/01e9bda9-2a2f-4101-9096-cf8c2dfce702.webp",
       "items": [
         {
           "id": "best-2",
@@ -690,19 +692,14 @@
           "text": "",
           "badge": "",
           "link": "/",
-          "image": "/uploads/pixabay-7074334.webp",
-          "images": [
-            "/uploads/pixabay-7650038.webp",
-            "/uploads/pixabay-7074317.webp",
-            "/uploads/pixabay-6910712.webp",
-            "/uploads/pixabay-6976433.webp"
-          ],
+          "image": "/uploads/0819eba4-9254-42f0-aaba-2a7b254a447d.webp",
+          "images": [],
           "colors": "",
           "sizes": "",
           "stock": "",
           "details": "",
           "shipping": "",
-          "specs": "",
+          "specs": "Material: \r\nMaterial Composition: \r\nLength: \r\nSleeve Length: \r\nNeckline: \r\nDesign: \r\nOccasion: \r\nFit: \r\nStyle: \r\nModel Stats: \r\nModel Wears: \r\nCare Instructions:",
           "createdAt": 0
         },
         {
@@ -711,7 +708,7 @@
           "text": "",
           "badge": "Sold Out",
           "link": "/",
-          "image": "/uploads/pixabay-5576796.webp",
+          "image": "/uploads/1a5a162e-6c43-4bf1-9f58-a706bcfcf419.webp",
           "images": [
             "/uploads/pixabay-852451.webp",
             "/uploads/pixabay-6893222.webp",
@@ -723,7 +720,7 @@
           "stock": "",
           "details": "",
           "shipping": "",
-          "specs": "",
+          "specs": "Material: \r\nMaterial Composition: \r\nLength: \r\nSleeve Length: \r\nNeckline: \r\nDesign: \r\nOccasion: \r\nFit: \r\nStyle: \r\nModel Stats: \r\nModel Wears: \r\nCare Instructions:",
           "createdAt": 0
         },
         {
@@ -753,19 +750,16 @@
           "text": "",
           "badge": "",
           "link": "/",
-          "image": "/uploads/pixabay-7987746.webp",
+          "image": "/uploads/779e178d-28b6-4a50-9b3e-d8235836f148.webp",
           "images": [
-            "/uploads/pixabay-6146369.webp",
-            "/uploads/pixabay-7891817.webp",
-            "/uploads/pixabay-6004282.webp",
-            "/uploads/pixabay-6004286.webp"
+            "/uploads/cc70e1d5-4bd7-4e94-b8de-0aafa6d2f55c.webp"
           ],
           "colors": "",
           "sizes": "",
           "stock": "",
           "details": "",
           "shipping": "",
-          "specs": "",
+          "specs": "Material: \r\nMaterial Composition: \r\nLength: \r\nSleeve Length: \r\nNeckline: \r\nDesign: \r\nOccasion: \r\nFit: \r\nStyle: \r\nModel Stats: \r\nModel Wears: \r\nCare Instructions:",
           "createdAt": 0
         }
       ],
@@ -781,7 +775,7 @@
       "text": "",
       "button": "",
       "link": "/",
-      "image": "/uploads/pixabay-5595847.webp",
+      "image": "/uploads/6e751246-b695-496a-bfe2-c84249f28a53.webp",
       "items": [],
       "source": "",
       "picks": [],
@@ -831,20 +825,6 @@
       "limit": 0
     },
     {
-      "id": "silk-stories",
-      "type": "products",
-      "title": "Silk stories",
-      "text": "",
-      "button": "",
-      "link": "/",
-      "image": "/uploads/pixabay-622373.webp",
-      "items": [],
-      "source": "",
-      "picks": [],
-      "hidden": false,
-      "limit": 0
-    },
-    {
       "id": "banarasi-sarees",
       "type": "products",
       "title": "Banarasi sarees",
@@ -865,7 +845,7 @@
       "text": "",
       "button": "",
       "link": "/",
-      "image": "/uploads/pixabay-5450103.webp",
+      "image": "/uploads/9f8b0659-94fd-4f47-8b8f-d8eea57d74b7.webp",
       "items": [],
       "source": "",
       "picks": [],
@@ -879,7 +859,21 @@
       "text": "",
       "button": "",
       "link": "/",
-      "image": "/uploads/pixabay-8026402.webp",
+      "image": "/uploads/33d1b4b7-ea25-4219-8e88-08133ea523c4.webp",
+      "items": [],
+      "source": "",
+      "picks": [],
+      "hidden": false,
+      "limit": 0
+    },
+    {
+      "id": "silk-stories",
+      "type": "products",
+      "title": "Silk stories",
+      "text": "",
+      "button": "",
+      "link": "/",
+      "image": "/uploads/pixabay-1050929.webp",
       "items": [],
       "source": "",
       "picks": [],
