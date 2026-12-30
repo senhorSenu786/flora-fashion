@@ -21,3 +21,6 @@ export const formatMenu = (menu: Menu) => menu.flatMap(m => [`${m.label} | ${m.l
 export const slug = (v: string) => v.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 // Links left as "/" open the collection with the same name.
 export const hrefFor = (link: string, name: string) => (link !== '/' ? link : /^(terms|privacy|refund|shipping-policy|contact)/.test(slug(name)) ? `/pages/${slug(name)}` : slug(name) === 'home' ? '/' : `/collections/${slug(name)}`);
+// Uploads named "-v.webp" also have smaller, pre-cropped copies.
+export const sized = (url: string, size: 'thumb' | 'banner') =>
+  /^\/uploads\/.+-v\.webp$/.test(url) ? url.replace(/\.webp$/, `-${size}.webp`) : url;

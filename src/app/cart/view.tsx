@@ -1,4 +1,5 @@
 'use client';
+import { sized } from '@/features/home/menu';
 import { amount, save, useCart } from '@/features/cart/cart';
 
 export function CartView() {
@@ -10,7 +11,7 @@ export function CartView() {
       <h1>Your cart</h1>
       {lines.map((l, i) => (
         <article key={`${l.id}${l.size}${l.color}`} className="line">
-          {l.image ? <img src={l.image} alt="" /> : <span />}
+          {l.image ? <img src={sized(l.image, 'thumb')} alt="" /> : <span />}
           <div>
             <a href={`/product/${l.id}`}>{l.name}</a>
             {l.color && <span>Colour: {l.color}</span>}{l.size && <span>Size: {l.size}</span>}

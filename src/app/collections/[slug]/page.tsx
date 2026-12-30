@@ -1,4 +1,4 @@
-import { slug as toSlug } from '@/features/home/menu';
+import { sized, slug as toSlug } from '@/features/home/menu';
 import { Filters } from './filters';
 import { getSite } from '@/features/home/store';
 import { Footer, Header, resolve } from '@/features/home/view';
@@ -38,7 +38,7 @@ export default async function Collection({ params, searchParams }: {
   return (<>
     <Header menu={header} logo={logo} />
     <main>
-      <div className="collection-banner" style={found?.image ? { backgroundImage: `url(${JSON.stringify(found.image)})` } : undefined}>
+      <div className="collection-banner" style={found?.image ? { backgroundImage: `url(${JSON.stringify(sized(found.image, 'banner'))})` } : undefined}>
         <p><a href="/">Home</a> /</p><h1>{title}</h1>
       </div>
       <Filters q={q} sort={sort} size={size} />
@@ -52,7 +52,7 @@ export default async function Collection({ params, searchParams }: {
         <p>{items.length} products</p>
         <ul>{items.slice((at - 1) * size, at * size).map(x => (
           <li key={x.id}><a href={`/product/${x.id}`}>
-            <span className="photo" style={x.image ? { backgroundImage: `url(${JSON.stringify(x.image)})` } : undefined} />
+            <span className="photo" style={x.image ? { backgroundImage: `url(${JSON.stringify(sized(x.image, 'thumb'))})` } : undefined} />
             {x.badge && <span className="badge">{x.badge}</span>}
             <span className="name">{x.name}</span><span>{x.text}</span>
           </a></li>

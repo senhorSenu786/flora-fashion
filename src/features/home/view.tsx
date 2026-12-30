@@ -1,5 +1,5 @@
 import { CartIcon } from '../cart/cart';
-import { hrefFor, slug } from './menu';
+import { hrefFor, sized, slug } from './menu';
 import type { Menu, Section } from './schema';
 
 const bg = (image: string) => (image ? { backgroundImage: `url(${JSON.stringify(image)})` } : undefined);
@@ -8,7 +8,7 @@ export function Block({ s }: { s: Section }) {
   const button = s.button && <a className="button" href={hrefFor(s.link, s.title)}>{s.button}</a>;
   if (s.type === 'hero' || s.type === 'banner' || s.type === 'story')
     return (
-      <section className={s.type} style={bg(s.image)}>
+      <section className={s.type} style={bg(sized(s.image, 'banner'))}>
         <div><h2>{s.title}</h2><p>{s.text}</p>{button}</div>
       </section>
     );
@@ -19,7 +19,7 @@ export function Block({ s }: { s: Section }) {
       {s.type !== 'cards' && button}
       <ul>{s.items.slice(0, s.limit || s.items.length).map(x => (
         <li key={x.id}><a href={s.type === 'products' ? `/product/${x.id}` : hrefFor(x.link, x.name)}>
-          {!['testimonials', 'features'].includes(s.type) && <span className="photo" style={bg(x.image)} />}
+          {!['testimonials', 'features'].includes(s.type) && <span className="photo" style={bg(sized(x.image, 'thumb'))} />}
           {s.type === 'features' && x.image && <img src={x.image} alt="" width={56} />}
           {x.badge && <span className="badge">{x.badge}</span>}
           <span className="caption">
@@ -64,6 +64,9 @@ export const Header = ({ menu, logo }: { menu: Menu; logo: string }) => (
 );
 // Product sections only choose which products to show; the products live in categories.
 export function resolve(s: Section, categories: Section[]): Section {
+  // Category cards always show their category's image, so one change appears everywhere.
+  if (s.type === 'categories' || s.type === 'cards')
+    return { ...s, items: s.items.map(x => ({ ...x, image: categories.find(c => c.id === slug(x.name))?.image || x.image })) };
   if (s.type !== 'products') return s;
   const all = categories.flatMap(c => c.items);
   const items = s.source === 'all' ? all

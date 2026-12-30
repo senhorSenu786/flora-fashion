@@ -2,7 +2,9 @@ import 'server-only';
 import { mkdir, readFile, unlink, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import sharp from 'sharp';
+import { writeVariants } from './variants.mjs';
 import { siteSchema, type Site } from './schema';
+import { sized } from './menu';
 import { migrate } from './migrate';
 import { defaults } from './defaults';
 
@@ -29,12 +31,9 @@ export async function saveImage(upload: File): Promise<string | null> {
     const image = sharp(Buffer.from(await upload.arrayBuffer()));
     const { format } = await image.metadata();
     if (!format || !['jpeg', 'png', 'webp'].includes(format)) return null;
-    const data = await image.rotate()
-      .resize({ width: 2400, height: 2400, fit: 'inside', withoutEnlargement: true })
-      .webp({ quality: 82 }).toBuffer();
-    const name = `${crypto.randomUUID()}.webp`;
+    const name = `${crypto.randomUUID()}-v.webp`;
     await mkdir(uploads, { recursive: true });
-    await writeFile(path.join(uploads, name), data);
+    await writeVariants(Buffer.from(await upload.arrayBuffer()), path.join(uploads, name.replace('.webp', '')));
     return `/uploads/${name}`;
   } catch (error) {
     console.error('Image conversion failed', error);
@@ -45,7 +44,8 @@ export async function removeUnused(images: string[], site: Site) {
   const used = JSON.stringify(site);
   for (const image of images)
     if (image.startsWith('/uploads/') && !used.includes(image))
-      await unlink(path.join(uploads, path.basename(image))).catch(() => {});
+      for (const file of new Set([image, sized(image, 'thumb'), sized(image, 'banner')]))
+        await unlink(path.join(uploads, path.basename(file))).catch(() => {});
 }
 export async function getOrders(): Promise<any[]> {
   try { return JSON.parse(await readFile(path.join(process.cwd(), 'data', 'orders.json'), 'utf8')); }

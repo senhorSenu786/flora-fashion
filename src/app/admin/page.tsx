@@ -1,3 +1,4 @@
+import { sized } from '@/features/home/menu';
 import { notFound } from 'next/navigation';
 import { cookies } from 'next/headers';
 import { getOrders, getSite } from '@/features/home/store';
@@ -111,7 +112,7 @@ const Delete = ({ s, what }: { s: Section; what: string }) => (
     <p>{s.title}</p><form action={act.removeSection}><Hidden id={s.id} /><button>Yes, delete</button></form>
   </Modal>
 );
-const Thumb = ({ src }: { src: string }) => <span className="thumb" style={src ? { backgroundImage: `url(${JSON.stringify(src)})` } : undefined} />;
+const Thumb = ({ src }: { src: string }) => <span className="thumb" style={src ? { backgroundImage: `url(${JSON.stringify(sized(src, 'thumb'))})` } : undefined} />;
 
 export default async function Admin({ searchParams }: { searchParams: Promise<{ error?: string; tab?: string; cat?: string }> }) {
   if (process.env.NODE_ENV === 'production') notFound();

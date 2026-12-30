@@ -330,3 +330,7 @@ header .drawer details details .row-link:not(summary){padding-left:44px}}
 @media(hover:none){.product .arrow{display:none}}
 .phone{display:flex;gap:8px}
 .shop-box .phone select{margin-top:6px;border:1px solid #ddd;border-radius:12px;padding:0 10px;font:inherit}
+/* One image, cropped to fit each place; keep faces in view */
+.photo,.thumb{background-position:center top}
+.hero,.banner,.story,.collection-banner{background-position:center 20%}
+.track>img,.line img{object-position:center top}

@@ -102,7 +102,19 @@ export async function saveItem(f: FormData) {
   const site = await load();
   const item = find(site, f)?.items.find(x => x.id === get(f, 'item'));
   if (!item) return;
+  const section = find(site, f);
+  const before = item.image;
   await applyItem(site, item, f);
+  // A new image on a home category card also becomes the category's image.
+  if (section && (section.type === 'categories' || section.type === 'cards') && item.image !== before) {
+    const fresh = await getSite();
+    const category = fresh.collections.find(c => c.id === slug(item.name));
+    if (category) {
+      const old = category.image;
+      category.image = item.image;
+      await commit(fresh, [old]);
+    }
+  }
 }
 export async function removeItem(f: FormData) {
   const site = await load();
